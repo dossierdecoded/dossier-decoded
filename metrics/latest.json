@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T16:25:02+00:00",
+ "updated": "2026-11-28T20:44:32+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 16650
+  "views": 16666
  },
  "instagram_account": {
   "followers_count": 11,
@@ -1181,7 +1181,7 @@
       "at": "2026-11-03T22:39:01Z"
      }
     ],
-    "avg_view_pct": 43.92,
+    "avg_view_pct": 44.02,
     "avg_view_sec": 28,
     "shares": 0,
     "subs_gained": 2
@@ -1788,7 +1788,7 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 5.9
+    "avg_watch_sec": 5.8
    },
    "title": "Three Mile Island Had Already Happened Once, 18 Months Earlier. Nobody Passed On the Warning.",
    "duration": 78.5
@@ -1916,8 +1916,8 @@
       "at": "2026-11-24T22:09:28Z"
      }
     ],
-    "avg_view_pct": 55.05,
-    "avg_view_sec": 36,
+    "avg_view_pct": 57.48,
+    "avg_view_sec": 37,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2079,14 +2079,14 @@
    "ig": {
     "id": "18109066283200535",
     "url": "https://www.instagram.com/reel/DgI--j-iGH4/",
-    "views": 139,
-    "reach": 129,
+    "views": 140,
+    "reach": 130,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "avg_watch_sec": 4.5
+    "avg_watch_sec": 4.6
    },
    "title": "Marie Antoinette Never Said \"Let Them Eat Cake\"",
    "duration": 63.4
@@ -2102,8 +2102,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-25T22:04:28Z",
-    "avg_view_pct": 99.38,
-    "avg_view_sec": 64,
+    "avg_view_pct": 56.57,
+    "avg_view_sec": 36,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2111,7 +2111,7 @@
     "id": "18118625785862903",
     "url": "https://www.instagram.com/reel/DgLj7f-uCn1/",
     "views": 10,
-    "reach": 10,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2132,19 +2132,23 @@
     "likes": 2,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-11-27T03:39:43Z"
+    "published": "2026-11-27T03:39:43Z",
+    "avg_view_pct": 53.47,
+    "avg_view_sec": 34,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18220719988357166",
     "url": "https://www.instagram.com/reel/DgOvEYkBeYk/",
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 3.5
+    "avg_watch_sec": 3.1
    },
    "title": "The First Thanksgiving Probably Had No Turkey",
    "duration": 63.9
@@ -2155,7 +2159,7 @@
    "yt": {
     "id": "DKj48OMYX5A",
     "url": "https://youtube.com/shorts/DKj48OMYX5A",
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2164,14 +2168,14 @@
    "ig": {
     "id": "18210399493375399",
     "url": "https://www.instagram.com/reel/DgQtaELJ3YS/",
-    "views": 5,
-    "reach": 4,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 1.9
+    "avg_watch_sec": 1.6
    },
    "title": "Paul Revere Never Shouted \"The British Are Coming\"",
    "duration": 62.5
@@ -2244,8 +2248,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-10-15T16:18:19Z",
-    "avg_view_pct": 74.46,
-    "avg_view_sec": 352,
+    "avg_view_pct": 65.74,
+    "avg_view_sec": 311,
     "shares": 0,
     "subs_gained": 0
    },
