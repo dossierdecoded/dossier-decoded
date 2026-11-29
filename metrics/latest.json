@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:24:19+00:00",
+ "updated": "2026-11-29T01:50:13+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 16666
@@ -2186,7 +2186,7 @@
    "yt": {
     "id": "pl-ah3pP5BE",
     "url": "https://youtube.com/shorts/pl-ah3pP5BE",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2195,14 +2195,14 @@
    "ig": {
     "id": "18164997382508053",
     "url": "https://www.instagram.com/reel/DgTSMVahN64/",
-    "views": 0,
-    "reach": 0,
+    "views": 31,
+    "reach": 28,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 0.0
+    "avg_watch_sec": 1.9
    },
    "title": "George Washington Never Had Wooden Teeth. Here's What They Were",
    "duration": 62.2
