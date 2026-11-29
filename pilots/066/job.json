@@ -1,0 +1,61 @@
+{
+ "slug": "066-salem-burning",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Not a single accused witch was burned at the stake in Salem. Myths you were taught in school, part four. In sixteen ninety-two, a wave of accusations swept through Salem Village, Massachusetts. About two hundred people were accused of witchcraft. Twenty were executed. But none of them by fire. Nineteen were hanged, at a rocky spot now called Proctor's Ledge. One man, Giles Corey, refused to enter a plea. So he was pressed to death under heavy stones. And at least five more people died in jail, waiting for trial. So why do we picture bonfires? Because in parts of Europe, burning was a common punishment for witchcraft. But Massachusetts followed English law, and in England, witchcraft was punished by hanging. Movies and Halloween did the rest. Which school myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file sixty-six. Because not a single accused witch was burned at the stake in Salem.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "exam",
+   "query": "Examination of a Witch Matteson 1853",
+   "n": 1
+  },
+  {
+   "slug": "trial",
+   "query": "Salem witch trial lithograph 1892",
+   "n": 1
+  },
+  {
+   "slug": "ledge",
+   "query": "Proctor's Ledge memorial Salem",
+   "n": 1
+  },
+  {
+   "slug": "witchhouse",
+   "query": "Witch House Salem Jonathan Corwin",
+   "n": 1
+  },
+  {
+   "slug": "corey",
+   "query": "Giles Corey pressed to death illustration",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "bell",
+   "text": "single distant church bell toll, somber, short",
+   "seconds": 2
+  }
+ ]
+}
