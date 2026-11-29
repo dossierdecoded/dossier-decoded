@@ -1,0 +1,151 @@
+{
+ "title": "SALEM WITCH TRIALS",
+ "case": "066",
+ "scenes": [
+  {
+   "at": "Not",
+   "type": "photo",
+   "photo": "photo-trial.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "label": "\"THE WITCH NO. 2\" · SALEM TRIAL LITHOGRAPH, 1892",
+   "stamp": "NONE BURNED",
+   "stamp_at": "Salem.",
+   "sfx_at": [
+    [
+     "bell",
+     "Not"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 4"
+  },
+  {
+   "at": "ninetytwo,",
+   "type": "card",
+   "text": "1692",
+   "sub": "SALEM VILLAGE, MASSACHUSETTS"
+  },
+  {
+   "at": "About",
+   "type": "card",
+   "text": "~200 ACCUSED"
+  },
+  {
+   "at": "Twenty",
+   "type": "card",
+   "text": "20 EXECUTED",
+   "red": true
+  },
+  {
+   "at": "fire.",
+   "type": "card",
+   "text": "NONE BY FIRE",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "fire."
+    ]
+   ]
+  },
+  {
+   "at": "Nineteen",
+   "type": "card",
+   "text": "19 HANGED"
+  },
+  {
+   "at": "Proctor's",
+   "type": "photo",
+   "photo": "photo-ledge.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "PROCTOR'S LEDGE MEMORIAL · SALEM, 2017"
+  },
+  {
+   "at": "Giles",
+   "type": "card",
+   "text": "GILES COREY",
+   "sub": "REFUSED TO ENTER A PLEA"
+  },
+  {
+   "at": "pressed",
+   "type": "card",
+   "text": "PRESSED TO DEATH\nUNDER STONES",
+   "red": true
+  },
+  {
+   "at": "jail,",
+   "type": "card",
+   "text": "5+ DIED IN JAIL"
+  },
+  {
+   "at": "bonfires?",
+   "type": "card",
+   "text": "SO WHY DO WE\nPICTURE BONFIRES?"
+  },
+  {
+   "at": "Europe,",
+   "type": "card",
+   "text": "EUROPE:\nBURNING WAS COMMON"
+  },
+  {
+   "at": "English",
+   "type": "photo",
+   "photo": "photo-witchhouse.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "THE WITCH HOUSE · SALEM (JUDGE CORWIN'S HOME)"
+  },
+  {
+   "at": "hanging.",
+   "type": "card",
+   "text": "ENGLISH LAW:\nHANGING",
+   "red": true,
+   "sfx_at": [
+    [
+     "paper",
+     "hanging."
+    ]
+   ]
+  },
+  {
+   "at": "Movies",
+   "type": "card",
+   "text": "MOVIES & HALLOWEEN\nDID THE REST"
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH SCHOOL MYTH\nSHOULD I BUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
