@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T09:22:06+00:00",
+ "updated": "2026-11-30T22:25:15+00:00",
  "youtube_channel": {
-  "subscribers": 512,
-  "views": 16692
+  "subscribers": 513,
+  "views": 16699
  },
  "instagram_account": {
   "followers_count": 11,
-  "media_count": 66,
+  "media_count": 67,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1532,8 +1532,8 @@
    "yt": {
     "id": "maXaxdrgjr4",
     "url": "https://youtube.com/shorts/maXaxdrgjr4",
-    "views": 262,
-    "likes": 21,
+    "views": 267,
+    "likes": 22,
     "comments": 2,
     "privacy": "public",
     "published": "2026-11-07T22:26:11Z",
@@ -1606,7 +1606,7 @@
    "yt": {
     "id": "HJvpg2dZWVU",
     "url": "https://youtube.com/shorts/HJvpg2dZWVU",
-    "views": 167,
+    "views": 168,
     "likes": 5,
     "comments": 1,
     "privacy": "public",
@@ -1830,7 +1830,7 @@
    "yt": {
     "id": "8p4b3NXAFC4",
     "url": "https://youtube.com/shorts/8p4b3NXAFC4",
-    "views": 25,
+    "views": 26,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2159,13 +2159,13 @@
    "yt": {
     "id": "DKj48OMYX5A",
     "url": "https://youtube.com/shorts/DKj48OMYX5A",
-    "views": 26,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-27T22:03:38Z",
-    "avg_view_pct": 61.71,
-    "avg_view_sec": 38,
+    "avg_view_pct": 50.24000000000001,
+    "avg_view_sec": 31,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2190,11 +2190,15 @@
    "yt": {
     "id": "pl-ah3pP5BE",
     "url": "https://youtube.com/shorts/pl-ah3pP5BE",
-    "views": 13,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-11-28T22:03:44Z"
+    "published": "2026-11-28T22:03:44Z",
+    "avg_view_pct": 61.419999999999995,
+    "avg_view_sec": 38,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18164997382508053",
@@ -2210,6 +2214,33 @@
    },
    "title": "George Washington Never Had Wooden Teeth. Here's What They Were",
    "duration": 62.2
+  },
+  {
+   "case": "066",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "8X_GEB7helI",
+    "url": "https://youtube.com/shorts/8X_GEB7helI",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-11-30T22:04:24Z"
+   },
+   "ig": {
+    "id": "18142275607728101",
+    "url": "https://www.instagram.com/reel/DgYb3T-hxlX/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "No Witches Were Burned at Salem. Here's What Really Happened",
+   "duration": 55.7
   },
   {
    "case": "L01",
