@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T18:28:24+00:00",
+ "updated": "2026-11-30T00:38:11+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 16668
+  "views": 16684
  },
  "instagram_account": {
   "followers_count": 11,
@@ -2159,11 +2159,15 @@
    "yt": {
     "id": "DKj48OMYX5A",
     "url": "https://youtube.com/shorts/DKj48OMYX5A",
-    "views": 23,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-11-27T22:03:38Z"
+    "published": "2026-11-27T22:03:38Z",
+    "avg_view_pct": 61.71,
+    "avg_view_sec": 38,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18210399493375399",
@@ -2195,8 +2199,8 @@
    "ig": {
     "id": "18164997382508053",
     "url": "https://www.instagram.com/reel/DgTSMVahN64/",
-    "views": 74,
-    "reach": 71,
+    "views": 77,
+    "reach": 74,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2289,7 +2293,7 @@
    "yt": {
     "id": "TcbPukLf_Q8",
     "url": "https://youtube.com/watch?v=TcbPukLf_Q8",
-    "views": 167,
+    "views": 168,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
