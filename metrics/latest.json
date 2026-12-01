@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T11:28:05+00:00",
+ "updated": "2026-12-01T21:59:51+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 16709
+  "views": 16718
  },
  "instagram_account": {
   "followers_count": 11,
-  "media_count": 67,
+  "media_count": 68,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -2164,8 +2164,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-27T22:03:38Z",
-    "avg_view_pct": 50.24000000000001,
-    "avg_view_sec": 31,
+    "avg_view_pct": 45.04,
+    "avg_view_sec": 28,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2190,13 +2190,13 @@
    "yt": {
     "id": "pl-ah3pP5BE",
     "url": "https://youtube.com/shorts/pl-ah3pP5BE",
-    "views": 17,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-28T22:03:44Z",
-    "avg_view_pct": 61.419999999999995,
-    "avg_view_sec": 38,
+    "avg_view_pct": 111.40999999999998,
+    "avg_view_sec": 70,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2221,7 +2221,7 @@
    "yt": {
     "id": "8X_GEB7helI",
     "url": "https://youtube.com/shorts/8X_GEB7helI",
-    "views": 6,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2237,10 +2237,37 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "avg_watch_sec": 10.1
+    "avg_watch_sec": 10.0
    },
    "title": "No Witches Were Burned at Salem. Here's What Really Happened",
    "duration": 55.7
+  },
+  {
+   "case": "067",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "LidsdWBcQg0",
+    "url": "https://youtube.com/shorts/LidsdWBcQg0",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-01T21:54:45Z"
+   },
+   "ig": {
+    "id": "18042408794846380",
+    "url": "https://www.instagram.com/reel/Dga_nLzufNS/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Did Lincoln Write the Gettysburg Address on an Envelope?",
+   "duration": 55.0
   },
   {
    "case": "L01",
