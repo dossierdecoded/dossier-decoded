@@ -1,0 +1,148 @@
+{
+ "title": "THE GETTYSBURG ADDRESS",
+ "case": "067",
+ "scenes": [
+  {
+   "at": "Lincoln",
+   "type": "photo",
+   "photo": "photo-lincoln.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "ABRAHAM LINCOLN · NOVEMBER 1863",
+   "stamp": "NOT ON AN ENVELOPE",
+   "stamp_at": "envelope.",
+   "sfx_at": [
+    [
+     "hit",
+     "Lincoln"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 5"
+  },
+  {
+   "at": "train",
+   "type": "card",
+   "text": "ON THE TRAIN\nTO GETTYSBURG...",
+   "sfx_at": [
+    [
+     "train",
+     "train"
+    ]
+   ]
+  },
+  {
+   "at": "scrap",
+   "type": "card",
+   "text": "A SCRAP OF PAPER"
+  },
+  {
+   "at": "true.",
+   "type": "card",
+   "text": "NOT TRUE",
+   "red": true,
+   "stamp": "MYTH",
+   "stamp_at": "true."
+  },
+  {
+   "at": "Five",
+   "type": "card",
+   "text": "5 COPIES IN\nLINCOLN'S HANDWRITING"
+  },
+  {
+   "at": "None",
+   "type": "photo",
+   "photo": "photo-bliss.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "label": "LINCOLN'S HANDWRITTEN COPY",
+   "fit": "contain"
+  },
+  {
+   "at": "earliest,",
+   "type": "card",
+   "text": "THE \"NICOLAY COPY\"",
+   "sub": "THE EARLIEST",
+   "sfx_at": [
+    [
+     "paper",
+     "earliest,"
+    ]
+   ]
+  },
+  {
+   "at": "stationery,",
+   "type": "card",
+   "text": "WHITE HOUSE\nSTATIONERY\nIN INK",
+   "red": true
+  },
+  {
+   "at": "Washington,",
+   "type": "card",
+   "text": "WRITTEN IN\nWASHINGTON",
+   "sub": "BEFORE THE TRAIN"
+  },
+  {
+   "at": "revising",
+   "type": "photo",
+   "photo": "photo-crowd.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "GETTYSBURG · NOVEMBER 19, 1863"
+  },
+  {
+   "at": "envelope",
+   "type": "card",
+   "text": "SO WHERE DID THE\nENVELOPE COME FROM?"
+  },
+  {
+   "at": "short",
+   "type": "card",
+   "text": "1906 STORY:\n\"THE PERFECT TRIBUTE\"",
+   "red": true
+  },
+  {
+   "at": "fiction,",
+   "type": "card",
+   "text": "FICTION"
+  },
+  {
+   "at": "schools",
+   "type": "card",
+   "text": "ASSIGNED IN\nSCHOOLS"
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH SCHOOL\nMYTH SHOULD\nI BUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
