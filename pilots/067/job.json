@@ -1,0 +1,61 @@
+{
+ "slug": "067-gettysburg-envelope",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Lincoln did not write the Gettysburg Address on the back of an envelope. Myths you were taught in school, part five. The story goes like this. On the train to Gettysburg, Lincoln grabs a scrap of paper and scribbles the most famous speech in American history. It's a great story. It's not true. Five copies of the speech in Lincoln's handwriting still exist. None of them is on an envelope. The earliest, called the Nicolay copy, begins on official White House stationery, written in ink. That means at least part of it was written in Washington, before he ever got on the train. Historians think he kept revising it right up to the ceremony. So where did the envelope come from? Largely from a nineteen oh six short story called The Perfect Tribute. It was fiction, but it was assigned in schools for decades, and the scene stuck. Which school myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file sixty-seven. Because Lincoln did not write the Gettysburg Address on the back of an envelope.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "lincoln",
+   "query": "Abraham Lincoln November 1863 Gardner portrait",
+   "n": 1
+  },
+  {
+   "slug": "nicolay",
+   "query": "Nicolay copy Gettysburg Address",
+   "n": 1
+  },
+  {
+   "slug": "crowd",
+   "query": "Lincoln at Gettysburg photograph crowd 1863",
+   "n": 1
+  },
+  {
+   "slug": "cemetery",
+   "query": "Gettysburg National Cemetery",
+   "n": 1
+  },
+  {
+   "slug": "bliss",
+   "query": "Bliss copy Gettysburg Address",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "train",
+   "text": "old steam train chugging and whistle, short",
+   "seconds": 2
+  }
+ ]
+}
