@@ -1,0 +1,152 @@
+{
+ "title": "THE GREAT WALL",
+ "case": "068",
+ "scenes": [
+  {
+   "at": "You",
+   "type": "photo",
+   "photo": "photo-wall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "THE GREAT WALL · MUTIANYU",
+   "stamp": "NOT FROM SPACE",
+   "stamp_at": "space.",
+   "sfx_at": [
+    [
+     "radio",
+     "You"
+    ]
+   ]
+  },
+  {
+   "at": "eyes.",
+   "type": "card",
+   "text": "NOT WITH\nYOUR OWN EYES"
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 6"
+  },
+  {
+   "at": "older",
+   "type": "card",
+   "text": "OLDER THAN\nSPACEFLIGHT"
+  },
+  {
+   "at": "thirtytwo,",
+   "type": "card",
+   "text": "1932",
+   "sub": "RIPLEY'S BELIEVE IT OR NOT!",
+   "sfx_at": [
+    [
+     "paper",
+     "thirtytwo,"
+    ]
+   ]
+  },
+  {
+   "at": "only",
+   "type": "card",
+   "text": "\"VISIBLE FROM\nTHE MOON\"",
+   "red": true,
+   "stamp": "MYTH",
+   "stamp_at": "Moon."
+  },
+  {
+   "at": "Nobody",
+   "type": "card",
+   "text": "NOBODY HAD\nBEEN TO SPACE"
+  },
+  {
+   "at": "Moon,",
+   "type": "photo",
+   "photo": "photo-earth.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "EARTH FROM APOLLO 17 · NASA",
+   "fit": "contain"
+  },
+  {
+   "at": "structure.",
+   "type": "card",
+   "text": "NO SINGLE HUMAN\nSTRUCTURE",
+   "red": true
+  },
+  {
+   "at": "low",
+   "type": "photo",
+   "photo": "photo-iss.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "INTERNATIONAL SPACE STATION · LOW ORBIT · NASA"
+  },
+  {
+   "at": "meters",
+   "type": "card",
+   "text": "ONLY A FEW\nMETERS WIDE"
+  },
+  {
+   "at": "stone,",
+   "type": "card",
+   "text": "SAME COLORS\nAS THE LAND"
+  },
+  {
+   "at": "Yang",
+   "type": "photo",
+   "photo": "photo-yang.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "YANG LIWEI · CHINA'S FIRST ASTRONAUT",
+   "stamp": "2003",
+   "stamp_at": "Liwei,"
+  },
+  {
+   "at": "beautiful,",
+   "type": "card",
+   "text": "\"I DIDN'T SEE\nTHE GREAT WALL\"",
+   "red": true
+  },
+  {
+   "at": "NASA",
+   "type": "card",
+   "text": "EASIER TO SPOT:\nHIGHWAYS\n& AIRPORTS"
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH SCHOOL\nMYTH SHOULD\nI BUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
