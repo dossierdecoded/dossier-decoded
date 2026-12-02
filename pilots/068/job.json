@@ -1,0 +1,61 @@
+{
+ "slug": "068-great-wall-space",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] You can't see the Great Wall of China from space. At least, not with your own eyes. Myths you were taught in school, part six. The claim is older than spaceflight. In nineteen thirty-two, a Ripley's Believe It or Not cartoon called the wall the only work of man that would be visible from the Moon. Nobody had been to space yet. Then people went. From the Moon, the Apollo astronauts couldn't make out any single human structure. Even from low orbit, it's hard. The wall is only a few meters wide, and it's built from local stone, the same colors as the land around it. In two thousand three, China sent its first astronaut, Yang Liwei, into orbit. When he came back, he was asked about the wall. He said the view was beautiful, but he didn't see the Great Wall. NASA says that from low orbit, highways and airports are often easier to spot. Which school myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file sixty-eight. Because you can't see the Great Wall of China from space.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "wall",
+   "query": "Great Wall of China Mutianyu",
+   "n": 1
+  },
+  {
+   "slug": "earth",
+   "query": "Blue Marble Apollo 17",
+   "n": 1
+  },
+  {
+   "slug": "iss",
+   "query": "ISS cupola Earth view astronaut",
+   "n": 1
+  },
+  {
+   "slug": "chiao",
+   "query": "Great Wall of China from ISS Leroy Chiao 2004",
+   "n": 1
+  },
+  {
+   "slug": "yang",
+   "query": "Yang Liwei astronaut",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "radio",
+   "text": "space mission radio static beep, short",
+   "seconds": 1.5
+  }
+ ]
+}
