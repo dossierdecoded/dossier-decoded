@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T09:18:47+00:00",
+ "updated": "2026-12-02T23:17:51+00:00",
  "youtube_channel": {
-  "subscribers": 513,
-  "views": 16718
+  "subscribers": 512,
+  "views": 16856
  },
  "instagram_account": {
   "followers_count": 12,
-  "media_count": 68,
+  "media_count": 69,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1549,10 +1549,10 @@
       "at": "2026-11-08T17:51:07Z"
      }
     ],
-    "avg_view_pct": 63.2,
-    "avg_view_sec": 46,
+    "avg_view_pct": 63.83,
+    "avg_view_sec": 47,
     "shares": 0,
-    "subs_gained": 1
+    "subs_gained": 2
    },
    "ig": {
     "id": "17960651835016601",
@@ -2009,8 +2009,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-21T22:02:49Z",
-    "avg_view_pct": 63.36999999999999,
-    "avg_view_sec": 37,
+    "avg_view_pct": 62.64999999999999,
+    "avg_view_sec": 36,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2195,8 +2195,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-28T22:03:44Z",
-    "avg_view_pct": 111.40999999999998,
-    "avg_view_sec": 70,
+    "avg_view_pct": 96.4,
+    "avg_view_sec": 60,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2221,11 +2221,15 @@
    "yt": {
     "id": "8X_GEB7helI",
     "url": "https://youtube.com/shorts/8X_GEB7helI",
-    "views": 18,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-11-30T22:04:24Z"
+    "published": "2026-11-30T22:04:24Z",
+    "avg_view_pct": 47.41,
+    "avg_view_sec": 26,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18142275607728101",
@@ -2248,7 +2252,7 @@
    "yt": {
     "id": "LidsdWBcQg0",
     "url": "https://youtube.com/shorts/LidsdWBcQg0",
-    "views": 105,
+    "views": 143,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2257,17 +2261,44 @@
    "ig": {
     "id": "18042408794846380",
     "url": "https://www.instagram.com/reel/Dga_nLzufNS/",
-    "views": 62,
-    "reach": 60,
+    "views": 76,
+    "reach": 74,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 5.5
+    "avg_watch_sec": 5.0
    },
    "title": "Did Lincoln Write the Gettysburg Address on an Envelope?",
    "duration": 55.0
+  },
+  {
+   "case": "068",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "unHzkETCYSw",
+    "url": "https://youtube.com/shorts/unHzkETCYSw",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-02T23:14:33Z"
+   },
+   "ig": {
+    "id": "18114214937522722",
+    "url": "https://www.instagram.com/reel/DgdtfC2Pk80/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Can You See the Great Wall of China From Space?",
+   "duration": 56.1
   },
   {
    "case": "L01",
@@ -2451,8 +2482,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-05T17:26:28Z",
-    "avg_view_pct": 1.06,
-    "avg_view_sec": 4,
+    "avg_view_pct": 21.75,
+    "avg_view_sec": 98,
     "shares": 0,
     "subs_gained": 0
    },
