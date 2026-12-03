@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T23:17:51+00:00",
+ "updated": "2026-12-03T11:53:24+00:00",
  "youtube_channel": {
-  "subscribers": 512,
-  "views": 16856
+  "subscribers": 513,
+  "views": 16893
  },
  "instagram_account": {
   "followers_count": 12,
@@ -1362,7 +1362,7 @@
    "yt": {
     "id": "Xlo3qxzc9BM",
     "url": "https://youtube.com/shorts/Xlo3qxzc9BM",
-    "views": 1361,
+    "views": 1362,
     "likes": 79,
     "comments": 3,
     "privacy": "public",
@@ -1904,7 +1904,7 @@
    "yt": {
     "id": "slatXkYrKR8",
     "url": "https://youtube.com/shorts/slatXkYrKR8",
-    "views": 24,
+    "views": 26,
     "likes": 1,
     "comments": 1,
     "privacy": "public",
@@ -1973,7 +1973,7 @@
    "yt": {
     "id": "rRvPsq8guk4",
     "url": "https://youtube.com/shorts/rRvPsq8guk4",
-    "views": 141,
+    "views": 143,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
@@ -2004,7 +2004,7 @@
    "yt": {
     "id": "TkAawj8RRZA",
     "url": "https://youtube.com/shorts/TkAawj8RRZA",
-    "views": 142,
+    "views": 143,
     "likes": 4,
     "comments": 0,
     "privacy": "public",
@@ -2035,7 +2035,7 @@
    "yt": {
     "id": "oblsBZrTb-U",
     "url": "https://youtube.com/shorts/oblsBZrTb-U",
-    "views": 5,
+    "views": 6,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2066,7 +2066,7 @@
    "yt": {
     "id": "KcUSGEhvcpg",
     "url": "https://youtube.com/shorts/KcUSGEhvcpg",
-    "views": 35,
+    "views": 37,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
@@ -2097,7 +2097,7 @@
    "yt": {
     "id": "tRSMvIjznqo",
     "url": "https://youtube.com/shorts/tRSMvIjznqo",
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2128,7 +2128,7 @@
    "yt": {
     "id": "tGAFwJ3sQKA",
     "url": "https://youtube.com/shorts/tGAFwJ3sQKA",
-    "views": 37,
+    "views": 38,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2159,7 +2159,7 @@
    "yt": {
     "id": "DKj48OMYX5A",
     "url": "https://youtube.com/shorts/DKj48OMYX5A",
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2190,7 +2190,7 @@
    "yt": {
     "id": "pl-ah3pP5BE",
     "url": "https://youtube.com/shorts/pl-ah3pP5BE",
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2221,7 +2221,7 @@
    "yt": {
     "id": "8X_GEB7helI",
     "url": "https://youtube.com/shorts/8X_GEB7helI",
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2252,7 +2252,7 @@
    "yt": {
     "id": "LidsdWBcQg0",
     "url": "https://youtube.com/shorts/LidsdWBcQg0",
-    "views": 143,
+    "views": 145,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2279,8 +2279,8 @@
    "yt": {
     "id": "unHzkETCYSw",
     "url": "https://youtube.com/shorts/unHzkETCYSw",
-    "views": 0,
-    "likes": 0,
+    "views": 833,
+    "likes": 16,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-02T23:14:33Z"
@@ -2288,14 +2288,14 @@
    "ig": {
     "id": "18114214937522722",
     "url": "https://www.instagram.com/reel/DgdtfC2Pk80/",
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 0.0
+    "avg_watch_sec": 2.8
    },
    "title": "Can You See the Great Wall of China From Space?",
    "duration": 56.1
