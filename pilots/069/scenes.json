@@ -1,0 +1,166 @@
+{
+ "title": "FRANKLIN'S TURKEY",
+ "case": "069",
+ "scenes": [
+  {
+   "at": "Benjamin",
+   "type": "photo",
+   "photo": "photo-turkey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "WILD TURKEY",
+   "stamp": "NOT THE PLAN",
+   "stamp_at": "bird.",
+   "sfx_at": [
+    [
+     "gobble",
+     "Benjamin"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 7"
+  },
+  {
+   "at": "letter.",
+   "type": "card",
+   "text": "ONE LETTER",
+   "sfx_at": [
+    [
+     "paper",
+     "letter."
+    ]
+   ]
+  },
+  {
+   "at": "January",
+   "type": "photo",
+   "photo": "photo-franklin.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "BENJAMIN FRANKLIN · AFTER DUPLESSIS",
+   "stamp": "JAN 1784",
+   "stamp_at": "Sarah"
+  },
+  {
+   "at": "Society",
+   "type": "card",
+   "text": "THE SOCIETY\nOF THE\nCINCINNATI"
+  },
+  {
+   "at": "badge",
+   "type": "photo",
+   "photo": "photo-cincinnati.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    2.0,
+    2.3
+   ],
+   "label": "SOCIETY OF THE CINCINNATI EMBLEM · MET MUSEUM"
+  },
+  {
+   "at": "bald",
+   "type": "photo",
+   "photo": "photo-eagle.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "BALD EAGLE"
+  },
+  {
+   "at": "moral",
+   "type": "card",
+   "text": "\"A BIRD OF\nBAD MORAL\nCHARACTER\"",
+   "red": true
+  },
+  {
+   "at": "lazy",
+   "type": "card",
+   "text": "\"TOO LAZY\nTO FISH FOR\nHIMSELF\"",
+   "red": true
+  },
+  {
+   "at": "turkey,",
+   "type": "photo",
+   "photo": "photo-turkey.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "label": "WILD TURKEY"
+  },
+  {
+   "at": "respectable",
+   "type": "card",
+   "text": "\"A MUCH MORE\nRESPECTABLE\nBIRD\""
+  },
+  {
+   "at": "joke",
+   "type": "card",
+   "text": "A JOKE IN A\nPRIVATE LETTER"
+  },
+  {
+   "at": "sent",
+   "type": "card",
+   "text": "NEVER SENT",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "sent"
+    ]
+   ]
+  },
+  {
+   "at": "Institute",
+   "type": "card",
+   "text": "FRANKLIN\nINSTITUTE:\n\"JUST A MYTH\"",
+   "stamp": "MYTH",
+   "stamp_at": "myth."
+  },
+  {
+   "at": "Seal",
+   "type": "card",
+   "text": "GREAT SEAL\nDESIGN, 1776",
+   "sub": "HIS IDEA: NO BIRDS AT ALL"
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH SCHOOL\nMYTH SHOULD\nI BUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
