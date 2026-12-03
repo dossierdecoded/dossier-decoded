@@ -1,0 +1,61 @@
+{
+ "slug": "069-franklin-turkey",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Benjamin Franklin never asked for the turkey to be America's national bird. Myths you were taught in school, part seven. The story comes from one letter. In January seventeen eighty-four, Franklin wrote to his daughter Sarah about a new club of army officers, the Society of the Cincinnati. Their badge had an eagle on it, and Franklin mocked it. He wrote that the bald eagle was a bird of bad moral character, that it steals its food from other birds, and that it's too lazy to fish for itself. The turkey, he said, was a much more respectable bird, and a true original native of America. That's it. A joke in a private letter. He never even sent it. The Franklin Institute calls the national bird story just a myth. And when Franklin actually helped design the Great Seal in seventeen seventy-six, his idea had no birds at all. Which school myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file sixty-nine. Because Benjamin Franklin never asked for the turkey to be America's national bird.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "franklin",
+   "query": "Benjamin Franklin Duplessis portrait",
+   "n": 1
+  },
+  {
+   "slug": "turkey",
+   "query": "wild turkey Meleagris gallopavo male",
+   "n": 1
+  },
+  {
+   "slug": "eagle",
+   "query": "bald eagle portrait",
+   "n": 1
+  },
+  {
+   "slug": "seal",
+   "query": "Great Seal of the United States obverse",
+   "n": 1
+  },
+  {
+   "slug": "cincinnati",
+   "query": "Society of the Cincinnati eagle insignia",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "gobble",
+   "text": "wild turkey gobble call outdoors, short",
+   "seconds": 1.5
+  }
+ ]
+}
