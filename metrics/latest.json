@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T23:26:38+00:00",
+ "updated": "2026-12-05T04:37:00+00:00",
  "youtube_channel": {
   "subscribers": 513,
-  "views": 17759
+  "views": 17775
  },
  "instagram_account": {
   "followers_count": 12,
@@ -1904,7 +1904,7 @@
    "yt": {
     "id": "slatXkYrKR8",
     "url": "https://youtube.com/shorts/slatXkYrKR8",
-    "views": 26,
+    "views": 27,
     "likes": 1,
     "comments": 1,
     "privacy": "public",
@@ -2252,7 +2252,7 @@
    "yt": {
     "id": "LidsdWBcQg0",
     "url": "https://youtube.com/shorts/LidsdWBcQg0",
-    "views": 145,
+    "views": 147,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2314,7 +2314,7 @@
    "yt": {
     "id": "0FVGCWcFRfw",
     "url": "https://youtube.com/shorts/0FVGCWcFRfw",
-    "views": 4,
+    "views": 9,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2323,14 +2323,14 @@
    "ig": {
     "id": "18078668093772900",
     "url": "https://www.instagram.com/reel/Dgiu8MAhj2T/",
-    "views": 4,
-    "reach": 3,
+    "views": 17,
+    "reach": 17,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 1.4
+    "avg_watch_sec": 2.0
    },
    "title": "Did Ben Franklin Want the Turkey as the National Bird?",
    "duration": 57.4
