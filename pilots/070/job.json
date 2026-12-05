@@ -1,0 +1,61 @@
+{
+ "slug": "070-ten-percent-brain",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] You don't use only ten percent of your brain. You use all of it. Myths you were taught in school, part eight. Brain scans show activity in every region. Even when you're resting, there's no part that just sits switched off. And if ninety percent were unused, most brain injuries wouldn't matter. They do. There's another clue. Your brain is only about two percent of your body weight, but it burns around twenty percent of your energy. Evolution doesn't keep an organ that expensive mostly idle. So where did ten percent come from? Around nineteen hundred, the Harvard psychologist William James wrote that people use only a small part of their mental potential. He never gave a number. Then, in nineteen thirty-six, the broadcaster Lowell Thomas wrote the preface to one of the best-selling self-help books ever, How to Win Friends and Influence People. He claimed James said the average person develops only ten percent of their mental ability. The number stuck, and capacity turned into brain. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file seventy. Because you don't use only ten percent of your brain.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "mri",
+   "query": "brain MRI sagittal",
+   "n": 1
+  },
+  {
+   "slug": "james",
+   "query": "William James portrait psychologist",
+   "n": 1
+  },
+  {
+   "slug": "thomas",
+   "query": "Lowell Thomas broadcaster",
+   "n": 1
+  },
+  {
+   "slug": "pet",
+   "query": "PET scan brain activity",
+   "n": 1
+  },
+  {
+   "slug": "brain",
+   "query": "human brain model lateral view",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "pulse",
+   "text": "electronic heartbeat monitor beep pulse, short",
+   "seconds": 1.5
+  }
+ ]
+}
