@@ -1,0 +1,159 @@
+{
+ "title": "10% OF YOUR BRAIN",
+ "case": "070",
+ "scenes": [
+  {
+   "at": "You",
+   "type": "photo",
+   "photo": "photo-mri.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "HUMAN BRAIN · MRI",
+   "stamp": "NOT 10%",
+   "stamp_at": "all",
+   "sfx_at": [
+    [
+     "pulse",
+     "You"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 8"
+  },
+  {
+   "at": "scans",
+   "type": "card",
+   "text": "BRAIN SCANS:\nACTIVE\nEVERYWHERE"
+  },
+  {
+   "at": "resting,",
+   "type": "card",
+   "text": "EVEN AT REST"
+  },
+  {
+   "at": "injuries",
+   "type": "card",
+   "text": "90% UNUSED?\nTHEN INJURIES\nWOULDN'T MATTER"
+  },
+  {
+   "at": "They",
+   "type": "card",
+   "text": "THEY DO.",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "They"
+    ]
+   ]
+  },
+  {
+   "at": "two",
+   "type": "card",
+   "text": "~2% OF\nBODY WEIGHT"
+  },
+  {
+   "at": "twenty",
+   "type": "card",
+   "text": "~20% OF\nYOUR ENERGY",
+   "red": true
+  },
+  {
+   "at": "Evolution",
+   "type": "card",
+   "text": "TOO EXPENSIVE\nTO SIT IDLE"
+  },
+  {
+   "at": "where",
+   "type": "card",
+   "text": "SO WHERE DID\n10% COME FROM?"
+  },
+  {
+   "at": "Harvard",
+   "type": "photo",
+   "photo": "photo-james.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "WILLIAM JAMES · HARVARD PSYCHOLOGIST"
+  },
+  {
+   "at": "small",
+   "type": "card",
+   "text": "\"A SMALL PART\nOF OUR\nPOTENTIAL\""
+  },
+  {
+   "at": "never",
+   "type": "card",
+   "text": "NO NUMBER",
+   "red": true
+  },
+  {
+   "at": "Lowell",
+   "type": "photo",
+   "photo": "photo-thomas.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "LOWELL THOMAS · BROADCASTER",
+   "stamp": "1936",
+   "stamp_at": "Thomas"
+  },
+  {
+   "at": "How",
+   "type": "card",
+   "text": "\"HOW TO\nWIN FRIENDS...\"",
+   "sub": "1936 BESTSELLER · PREFACE",
+   "sfx_at": [
+    [
+     "paper",
+     "How"
+    ]
+   ]
+  },
+  {
+   "at": "ten",
+   "type": "card",
+   "text": "\"10 PERCENT\"",
+   "red": true
+  },
+  {
+   "at": "capacity",
+   "type": "card",
+   "text": "\"CAPACITY\" →\n\"BRAIN\"",
+   "stamp": "MYTH",
+   "stamp_at": "brain."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
