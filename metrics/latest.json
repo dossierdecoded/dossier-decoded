@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T19:28:49+00:00",
+ "updated": "2026-12-06T22:24:42+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 17837
  },
  "instagram_account": {
   "followers_count": 12,
-  "media_count": 71,
+  "media_count": 72,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1675,7 +1675,7 @@
    "yt": {
     "id": "dg2gILo5XrI",
     "url": "https://youtube.com/shorts/dg2gILo5XrI",
-    "views": 66,
+    "views": 67,
     "likes": 4,
     "comments": 0,
     "privacy": "public",
@@ -1916,8 +1916,8 @@
       "at": "2026-11-24T22:09:28Z"
      }
     ],
-    "avg_view_pct": 54.28000000000001,
-    "avg_view_sec": 35,
+    "avg_view_pct": 52.88,
+    "avg_view_sec": 34,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2288,7 +2288,7 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-02T23:14:33Z",
-    "avg_view_pct": 49.75,
+    "avg_view_pct": 49.4,
     "avg_view_sec": 28,
     "shares": 0,
     "subs_gained": 1
@@ -2314,11 +2314,15 @@
    "yt": {
     "id": "0FVGCWcFRfw",
     "url": "https://youtube.com/shorts/0FVGCWcFRfw",
-    "views": 39,
+    "views": 43,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-04T22:03:04Z"
+    "published": "2026-12-04T22:03:04Z",
+    "avg_view_pct": 54.17000000000001,
+    "avg_view_sec": 31,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18078668093772900",
@@ -2341,7 +2345,7 @@
    "yt": {
     "id": "XFDJowTAKkk",
     "url": "https://youtube.com/shorts/XFDJowTAKkk",
-    "views": 20,
+    "views": 45,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2361,6 +2365,33 @@
    },
    "title": "Do We Really Only Use 10% of Our Brain?",
    "duration": 63.8
+  },
+  {
+   "case": "071",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "XQV8va-I5UU",
+    "url": "https://youtube.com/shorts/XQV8va-I5UU",
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-06T22:03:37Z"
+   },
+   "ig": {
+    "id": "18136874716599319",
+    "url": "https://www.instagram.com/reel/Dgn4hgEgoAh/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Does Lightning Ever Strike the Same Place Twice?",
+   "duration": 60.8
   },
   {
    "case": "L01",
