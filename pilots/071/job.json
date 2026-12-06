@@ -1,0 +1,61 @@
+{
+ "slug": "071-lightning-twice",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Lightning strikes the same place twice all the time. Myths you were taught in school, part nine. The Empire State Building gets hit around two dozen times a year. The National Weather Service puts the average at twenty-three. In one storm, it was hit eight times in twenty-four minutes. Tall, pointed, isolated objects are exactly what lightning looks for, so it keeps finding the same ones. And it doesn't just happen to buildings. Roy Sullivan was a park ranger in Shenandoah National Park in Virginia. Between nineteen forty-two and nineteen seventy-seven, he was struck by lightning seven separate times, and survived every one. Guinness still lists him as the most lightning-struck person on record. Even a single flash can hit twice. One bolt often contains several strokes, racing down the same channel a fraction of a second apart. So if you're sheltering under the same tree where lightning hit last time, move. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file seventy-one. Because lightning strikes the same place twice all the time.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "esb",
+   "query": "lightning strikes Empire State Building",
+   "n": 1
+  },
+  {
+   "slug": "bolt",
+   "query": "lightning bolt night sky cloud to ground",
+   "n": 1
+  },
+  {
+   "slug": "shen",
+   "query": "Shenandoah National Park Skyline Drive",
+   "n": 1
+  },
+  {
+   "slug": "multi",
+   "query": "multiple lightning strikes long exposure",
+   "n": 1
+  },
+  {
+   "slug": "esb2",
+   "query": "Empire State Building antenna spire",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "thunder",
+   "text": "loud close thunder crack and rumble, short",
+   "seconds": 2
+  }
+ ]
+}
