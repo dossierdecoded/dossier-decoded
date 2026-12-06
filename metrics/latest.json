@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T21:45:43+00:00",
+ "updated": "2026-12-06T02:33:28+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 17793
  },
  "instagram_account": {
   "followers_count": 12,
-  "media_count": 70,
+  "media_count": 71,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -2314,7 +2314,7 @@
    "yt": {
     "id": "0FVGCWcFRfw",
     "url": "https://youtube.com/shorts/0FVGCWcFRfw",
-    "views": 34,
+    "views": 36,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2323,17 +2323,44 @@
    "ig": {
     "id": "18078668093772900",
     "url": "https://www.instagram.com/reel/Dgiu8MAhj2T/",
-    "views": 21,
-    "reach": 20,
+    "views": 27,
+    "reach": 25,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 1.9
+    "avg_watch_sec": 2.0
    },
    "title": "Did Ben Franklin Want the Turkey as the National Bird?",
    "duration": 57.4
+  },
+  {
+   "case": "070",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "XFDJowTAKkk",
+    "url": "https://youtube.com/shorts/XFDJowTAKkk",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-06T02:30:03Z"
+   },
+   "ig": {
+    "id": "18090968756307464",
+    "url": "https://www.instagram.com/reel/DglyTJfx6O5/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Do We Really Only Use 10% of Our Brain?",
+   "duration": 63.8
   },
   {
    "case": "L01",
