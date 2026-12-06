@@ -1,0 +1,148 @@
+{
+ "title": "LIGHTNING STRIKES TWICE",
+ "case": "071",
+ "scenes": [
+  {
+   "at": "Lightning",
+   "type": "photo",
+   "photo": "photo-bolt.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "LIGHTNING OVER DENVER",
+   "stamp": "TWICE? ALL THE TIME",
+   "stamp_at": "time.",
+   "sfx_at": [
+    [
+     "thunder",
+     "Lightning"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 9"
+  },
+  {
+   "at": "Empire",
+   "type": "photo",
+   "photo": "photo-esb2.jpg",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "EMPIRE STATE BUILDING · NEW YORK"
+  },
+  {
+   "at": "twentythree.",
+   "type": "card",
+   "text": "~23 STRIKES\nA YEAR",
+   "sub": "NATIONAL WEATHER SERVICE",
+   "red": true
+  },
+  {
+   "at": "eight",
+   "type": "card",
+   "text": "8 STRIKES IN\n24 MINUTES",
+   "sfx_at": [
+    [
+     "thunder",
+     "eight"
+    ]
+   ]
+  },
+  {
+   "at": "Tall,",
+   "type": "card",
+   "text": "TALL · POINTED\nISOLATED"
+  },
+  {
+   "at": "buildings.",
+   "type": "card",
+   "text": "NOT JUST\nBUILDINGS"
+  },
+  {
+   "at": "Roy",
+   "type": "photo",
+   "photo": "photo-shen.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "SHENANDOAH NATIONAL PARK · VIRGINIA"
+  },
+  {
+   "at": "seven",
+   "type": "card",
+   "text": "ROY SULLIVAN:\nSTRUCK 7 TIMES",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "seven"
+    ]
+   ]
+  },
+  {
+   "at": "survived",
+   "type": "card",
+   "text": "SURVIVED\nEVERY ONE"
+  },
+  {
+   "at": "Guinness",
+   "type": "card",
+   "text": "GUINNESS:\nMOST LIGHTNING-\nSTRUCK PERSON"
+  },
+  {
+   "at": "single",
+   "type": "photo",
+   "photo": "photo-multi.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "label": "LIGHTNING STORM · KAZAKHSTAN"
+  },
+  {
+   "at": "strokes,",
+   "type": "card",
+   "text": "ONE FLASH,\nSEVERAL STROKES"
+  },
+  {
+   "at": "move.",
+   "type": "card",
+   "text": "MOVE.",
+   "red": true
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
