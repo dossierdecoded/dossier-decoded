@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T10:11:30+00:00",
+ "updated": "2026-12-07T22:25:13+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 17837
+  "views": 17940
  },
  "instagram_account": {
   "followers_count": 12,
-  "media_count": 72,
+  "media_count": 73,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1045,7 +1045,7 @@
    "yt": {
     "id": "WlBo1D2awjs",
     "url": "https://youtube.com/shorts/WlBo1D2awjs",
-    "views": 164,
+    "views": 165,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -1916,8 +1916,8 @@
       "at": "2026-11-24T22:09:28Z"
      }
     ],
-    "avg_view_pct": 52.88,
-    "avg_view_sec": 34,
+    "avg_view_pct": 55.02,
+    "avg_view_sec": 36,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2071,8 +2071,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-24T22:03:13Z",
-    "avg_view_pct": 50.07,
-    "avg_view_sec": 32,
+    "avg_view_pct": 51.849999999999994,
+    "avg_view_sec": 33,
     "shares": 0,
     "subs_gained": 1
    },
@@ -2319,8 +2319,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-04T22:03:04Z",
-    "avg_view_pct": 54.17000000000001,
-    "avg_view_sec": 31,
+    "avg_view_pct": 51.21,
+    "avg_view_sec": 29,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2345,11 +2345,15 @@
    "yt": {
     "id": "XFDJowTAKkk",
     "url": "https://youtube.com/shorts/XFDJowTAKkk",
-    "views": 66,
+    "views": 69,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-06T02:30:03Z"
+    "published": "2026-12-06T02:30:03Z",
+    "avg_view_pct": 27.88,
+    "avg_view_sec": 17,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18090968756307464",
@@ -2372,7 +2376,7 @@
    "yt": {
     "id": "XQV8va-I5UU",
     "url": "https://youtube.com/shorts/XQV8va-I5UU",
-    "views": 42,
+    "views": 54,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2392,6 +2396,33 @@
    },
    "title": "Does Lightning Ever Strike the Same Place Twice?",
    "duration": 60.8
+  },
+  {
+   "case": "072",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "u4-_0Y0o38M",
+    "url": "https://youtube.com/shorts/u4-_0Y0o38M",
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-07T22:03:21Z"
+   },
+   "ig": {
+    "id": "18135471055888190",
+    "url": "https://www.instagram.com/reel/DgqdZ_0hCmE/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Do Goldfish Really Have a 3-Second Memory?",
+   "duration": 56.5
   },
   {
    "case": "L01",
@@ -2480,8 +2511,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-10-18T16:10:09Z",
-    "avg_view_pct": 22.62,
-    "avg_view_sec": 108,
+    "avg_view_pct": 22.58,
+    "avg_view_sec": 107,
     "shares": 1,
     "subs_gained": 0
    },
