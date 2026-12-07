@@ -1,0 +1,135 @@
+{
+ "title": "GOLDFISH MEMORY",
+ "case": "072",
+ "scenes": [
+  {
+   "at": "Goldfish",
+   "type": "photo",
+   "photo": "photo-tank.jpg",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "label": "GOLDFISH",
+   "stamp": "NOT 3 SECONDS",
+   "stamp_at": "months.",
+   "sfx_at": [
+    [
+     "bubbles",
+     "Goldfish"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 10"
+  },
+  {
+   "at": "number.",
+   "type": "card",
+   "text": "3 SECONDS?\n10 SECONDS?"
+  },
+  {
+   "at": "tested",
+   "type": "card",
+   "text": "SCIENTISTS\nTESTED IT"
+  },
+  {
+   "at": "Plymouth,",
+   "type": "card",
+   "text": "UNIVERSITY\nOF PLYMOUTH",
+   "sub": "UK",
+   "sfx_at": [
+    [
+     "paper",
+     "Plymouth,"
+    ]
+   ]
+  },
+  {
+   "at": "lever",
+   "type": "card",
+   "text": "A LEVER THAT\nRELEASES FOOD"
+  },
+  {
+   "at": "learned",
+   "type": "card",
+   "text": "THEY LEARNED\nTO PRESS IT"
+  },
+  {
+   "at": "hour",
+   "type": "card",
+   "text": "FOOD ONLY\n1 HOUR A DAY"
+  },
+  {
+   "at": "schedule.",
+   "type": "card",
+   "text": "THEY LEARNED\nA SCHEDULE",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "schedule."
+    ]
+   ]
+  },
+  {
+   "at": "Israel,",
+   "type": "photo",
+   "photo": "photo-school.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "label": "FISH IN THE OPEN SEA"
+  },
+  {
+   "at": "Months",
+   "type": "card",
+   "text": "MONTHS LATER,\nTHEY CAME BACK",
+   "red": true
+  },
+  {
+   "at": "colors",
+   "type": "card",
+   "text": "COLORS · MAZES\nFACES"
+  },
+  {
+   "at": "compliment.",
+   "type": "photo",
+   "photo": "photo-tank.jpg",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "label": "GOLDFISH",
+   "stamp": "MYTH",
+   "stamp_at": "compliment."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
