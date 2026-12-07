@@ -561,6 +561,15 @@
   },
   {
    "case": "073",
+   "slug": "man-from-taured",
+   "topic": "The Man from Taured (Tokyo airport, 1954): what the evidence actually shows",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "TANMAY REQUESTED for Tue 8 Dec. Trace earliest printed source (1981 Colin Wilson 'The Directory of Possibilities'?); no Japanese records; question title e.g. 'Did a Man from a Country That Doesn't Exist Land in Tokyo?'"
+  },
+  {
+   "case": "074",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
    "pillar": "Turned out true",
@@ -569,7 +578,7 @@
    "hints": "1974 Senate hearing transcript on weather modification"
   },
   {
-   "case": "074",
+   "case": "075",
    "slug": "cointelpro",
    "topic": "COINTELPRO and the 1971 Media, Pennsylvania FBI office burglary that exposed it",
    "pillar": "Exposed",
@@ -578,7 +587,7 @@
    "hints": "FBI Vault COINTELPRO files; Church Committee report (senate.gov)"
   },
   {
-   "case": "075",
+   "case": "076",
    "slug": "sea-spray",
    "topic": "Operation Sea-Spray: the US Navy sprayed bacteria over San Francisco (1950)",
    "pillar": "Turned out true",
@@ -587,7 +596,7 @@
    "hints": "1977 Senate subcommittee hearings on Army biological testing"
   },
   {
-   "case": "076",
+   "case": "077",
    "slug": "mockingbird",
    "topic": "Operation Mockingbird and the CIA 'Family Jewels'",
    "pillar": "Exposed",
@@ -596,7 +605,7 @@
    "hints": "CIA Family Jewels PDF (cia.gov reading room); Church Committee"
   },
   {
-   "case": "077",
+   "case": "078",
    "slug": "iceworm",
    "topic": "Project Iceworm and Camp Century: a nuclear base hidden under Greenland's ice",
    "pillar": "Turned out true",
@@ -605,7 +614,7 @@
    "hints": "US Army Corps of Engineers PD photos and film stills"
   },
   {
-   "case": "078",
+   "case": "079",
    "slug": "mattoon",
    "topic": "The Mad Gasser of Mattoon (1944)",
    "pillar": "Unsolved",
@@ -614,7 +623,7 @@
    "hints": "Contemporary newspaper scans on Commons"
   },
   {
-   "case": "079",
+   "case": "080",
    "slug": "bat-bombs",
    "topic": "Project X-Ray: the US plan to firebomb Japan with bats",
    "pillar": "Strange but true",
@@ -623,7 +632,7 @@
    "hints": "USMC/US Army PD photos; the bats burned down a test base"
   },
   {
-   "case": "080",
+   "case": "081",
    "slug": "washtub",
    "topic": "Operation Washtub: FBI-trained stay-behind agents in Alaska",
    "pillar": "Turned out true",
