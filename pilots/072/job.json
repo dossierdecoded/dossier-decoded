@@ -1,0 +1,61 @@
+{
+ "slug": "072-goldfish-memory",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Goldfish do not have a three-second memory. They can remember things for months. Myths you were taught in school, part ten. Even the myth can't decide on a number. Sometimes it's three seconds, sometimes ten. But scientists have tested it. At the University of Plymouth, researchers gave goldfish a lever that released food. The fish learned to press it. Then the lever was set to work for only one hour a day. The fish started pressing it mostly around that hour. They had learned a schedule. In Israel, researchers trained fish to come to a sound at feeding time, then released them into the sea. Months later, the same sound brought them back. Goldfish have also been trained to tell colors apart, follow mazes, and recognize the people who feed them. So the next time someone says they have the memory of a goldfish, tell them that's actually a compliment. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file seventy-two. Because goldfish do not have a three-second memory.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "gold",
+   "query": "goldfish Carassius auratus close up",
+   "n": 1
+  },
+  {
+   "slug": "bowl",
+   "query": "goldfish bowl",
+   "n": 1
+  },
+  {
+   "slug": "tank",
+   "query": "goldfish aquarium",
+   "n": 1
+  },
+  {
+   "slug": "school",
+   "query": "school of fish sea underwater",
+   "n": 1
+  },
+  {
+   "slug": "gold2",
+   "query": "orange goldfish swimming",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "bubbles",
+   "text": "underwater bubbles aquarium, short",
+   "seconds": 2
+  }
+ ]
+}
