@@ -1,0 +1,155 @@
+{
+ "title": "THE MAN FROM TAURED",
+ "case": "073",
+ "scenes": [
+  {
+   "at": "In",
+   "type": "photo",
+   "photo": "photo-haneda.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "HANEDA AIRPORT · TOKYO · 1950s",
+   "stamp": "TAURED?",
+   "stamp_at": "exist.",
+   "sfx_at": [
+    [
+     "stampin",
+     "In"
+    ]
+   ]
+  },
+  {
+   "at": "story.",
+   "type": "card",
+   "text": "THAT'S\nTHE STORY",
+   "red": true
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS FROM\nTHE INTERNET",
+   "sub": "PART 1"
+  },
+  {
+   "at": "businessman",
+   "type": "card",
+   "text": "A WELL-DRESSED\nBUSINESSMAN"
+  },
+  {
+   "at": "Taured,",
+   "type": "card",
+   "text": "PASSPORT:\n\"TAURED\"",
+   "red": true,
+   "sfx_at": [
+    [
+     "stampin",
+     "Taured,"
+    ]
+   ]
+  },
+  {
+   "at": "Andorra",
+   "type": "photo",
+   "photo": "photo-andorra.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "ANDORRA · WHERE HE SUPPOSEDLY POINTED"
+  },
+  {
+   "at": "hotel",
+   "type": "card",
+   "text": "LOCKED IN\nA HOTEL ROOM"
+  },
+  {
+   "at": "gone,",
+   "type": "card",
+   "text": "BY MORNING:\nGONE",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "gone,"
+    ]
+   ]
+  },
+  {
+   "at": "true?",
+   "type": "card",
+   "text": "SO IS IT TRUE?"
+  },
+  {
+   "at": "newspaper",
+   "type": "card",
+   "text": "NO 1954\nNEWSPAPER"
+  },
+  {
+   "at": "record.",
+   "type": "card",
+   "text": "NO OFFICIAL\nRECORD",
+   "red": true
+  },
+  {
+   "at": "eightyone,",
+   "type": "card",
+   "text": "FIRST IN PRINT:\n1981",
+   "sub": "\"THE DIRECTORY OF POSSIBILITIES\"",
+   "sfx_at": [
+    [
+     "paper",
+     "eightyone,"
+    ]
+   ]
+  },
+  {
+   "at": "twentyseven",
+   "type": "card",
+   "text": "27 YEARS LATER"
+  },
+  {
+   "at": "real",
+   "type": "card",
+   "text": "A REAL MAN\nBEHIND IT?"
+  },
+  {
+   "at": "fiftynine,",
+   "type": "card",
+   "text": "1959 · A FAKE\nPASSPORT",
+   "red": true
+  },
+  {
+   "at": "convicted",
+   "type": "card",
+   "text": "CONVICTED · 1960"
+  },
+  {
+   "at": "misspelling",
+   "type": "card",
+   "text": "\"TAURED\" →\n\"TUAREG\"?",
+   "stamp": "MYTH",
+   "stamp_at": "Tuareg."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH STORY\nSHOULD I\nINVESTIGATE NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
