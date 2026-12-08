@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T09:41:05+00:00",
+ "updated": "2026-12-08T21:42:10+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 17959
+  "views": 18038
  },
  "instagram_account": {
   "followers_count": 12,
@@ -1081,7 +1081,7 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-10-25T21:11:26Z",
-    "avg_view_pct": 86.13,
+    "avg_view_pct": 84.75,
     "avg_view_sec": 55,
     "shares": 0,
     "subs_gained": 0
@@ -1680,8 +1680,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-11T22:04:57Z",
-    "avg_view_pct": 61.89,
-    "avg_view_sec": 36,
+    "avg_view_pct": 60.22,
+    "avg_view_sec": 35,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2221,7 +2221,7 @@
    "yt": {
     "id": "8X_GEB7helI",
     "url": "https://youtube.com/shorts/8X_GEB7helI",
-    "views": 31,
+    "views": 37,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2319,8 +2319,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-04T22:03:04Z",
-    "avg_view_pct": 51.21,
-    "avg_view_sec": 29,
+    "avg_view_pct": 56.53,
+    "avg_view_sec": 32,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2350,8 +2350,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-06T02:30:03Z",
-    "avg_view_pct": 27.88,
-    "avg_view_sec": 17,
+    "avg_view_pct": 35.46,
+    "avg_view_sec": 22,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2380,7 +2380,11 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-06T22:03:37Z"
+    "published": "2026-12-06T22:03:37Z",
+    "avg_view_pct": 48.91,
+    "avg_view_sec": 29,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18136874716599319",
@@ -2403,7 +2407,7 @@
    "yt": {
     "id": "u4-_0Y0o38M",
     "url": "https://youtube.com/shorts/u4-_0Y0o38M",
-    "views": 62,
+    "views": 86,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
