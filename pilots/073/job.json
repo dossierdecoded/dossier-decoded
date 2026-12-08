@@ -1,0 +1,61 @@
+{
+ "slug": "073-man-from-taured",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] In nineteen fifty-four, a man landed at Tokyo airport with a passport from a country that doesn't exist. At least, that's the story. Myths you were taught on the internet, part one. The legend goes like this. A well-dressed businessman arrives at Haneda Airport. His passport says Taured, a country nobody has heard of. He points to Andorra on a map. Officials lock him in a hotel room overnight. By morning, he's gone, and so are his papers. So is it true? Nobody has ever found a newspaper from nineteen fifty-four that mentions it, or a single official record. The earliest known version in print is one line in a book from nineteen eighty-one, The Directory of Possibilities, twenty-seven years later. But there may be a real man behind it. In nineteen fifty-nine, a traveler entered Japan on a passport that turned out to be fake. He told police an elaborate life story, was convicted in nineteen sixty, and newspapers reported a strange country name, Taured. That was likely a misspelling of Tuareg. Which story should I investigate next? Tell me in the comments. This is Dossier Decoded, case file seventy-three.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "haneda",
+   "query": "Haneda Airport 1950s",
+   "n": 1
+  },
+  {
+   "slug": "passport",
+   "query": "old passport 1950s",
+   "n": 1
+  },
+  {
+   "slug": "andorra",
+   "query": "Andorra la Vella mountains",
+   "n": 1
+  },
+  {
+   "slug": "tokyo",
+   "query": "Tokyo 1950s street photograph",
+   "n": 1
+  },
+  {
+   "slug": "map",
+   "query": "world map 1954",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "stampin",
+   "text": "passport stamp thud at a desk, short",
+   "seconds": 1
+  }
+ ]
+}
