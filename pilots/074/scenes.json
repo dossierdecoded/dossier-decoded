@@ -1,0 +1,133 @@
+{
+ "title": "THE PENNY DROP",
+ "case": "074",
+ "scenes": [
+  {
+   "at": "A",
+   "type": "photo",
+   "photo": "photo-esb.jpg",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "EMPIRE STATE BUILDING · NEW YORK",
+   "stamp": "WOULDN'T KILL YOU",
+   "stamp_at": "sting.",
+   "sfx_at": [
+    [
+     "coin",
+     "A"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 11"
+  },
+  {
+   "at": "skull",
+   "type": "card",
+   "text": "\"IT COULD CRACK\nA SKULL\""
+  },
+  {
+   "at": "air,",
+   "type": "photo",
+   "photo": "photo-penny.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "U.S. PENNY",
+   "fit": "contain"
+  },
+  {
+   "at": "two",
+   "type": "card",
+   "text": "NO AIR:\n~200 MPH",
+   "red": true
+  },
+  {
+   "at": "Earth",
+   "type": "card",
+   "text": "BUT EARTH\nHAS AIR"
+  },
+  {
+   "at": "flutters",
+   "type": "card",
+   "text": "IT TUMBLES\nAND FLUTTERS",
+   "sfx_at": [
+    [
+     "coin",
+     "flutters"
+    ]
+   ]
+  },
+  {
+   "at": "Bloomfield",
+   "type": "card",
+   "text": "LOUIS BLOOMFIELD",
+   "sub": "PHYSICIST · UNIVERSITY OF VIRGINIA"
+  },
+  {
+   "at": "fifty",
+   "type": "card",
+   "text": "TOP SPEED\nAFTER ~50 FEET"
+  },
+  {
+   "at": "twentyfive",
+   "type": "card",
+   "text": "~25 MPH",
+   "red": true,
+   "stamp": "MYTH",
+   "stamp_at": "hour."
+  },
+  {
+   "at": "flicked",
+   "type": "card",
+   "text": "\"LIKE BEING\nFLICKED ON\nTHE FOREHEAD\""
+  },
+  {
+   "at": "MythBusters",
+   "type": "card",
+   "text": "MYTHBUSTERS\n2003",
+   "sfx_at": [
+    [
+     "paper",
+     "MythBusters"
+    ]
+   ]
+  },
+  {
+   "at": "bounced",
+   "type": "card",
+   "text": "THE PENNIES\nBOUNCED OFF",
+   "red": true
+  },
+  {
+   "at": "Heavier",
+   "type": "card",
+   "text": "HEAVIER OBJECTS?\nDIFFERENT STORY"
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
