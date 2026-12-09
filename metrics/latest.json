@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T21:42:10+00:00",
+ "updated": "2026-12-09T03:08:19+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 18038
+  "views": 18072
  },
  "instagram_account": {
   "followers_count": 12,
-  "media_count": 73,
+  "media_count": 74,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1362,7 +1362,7 @@
    "yt": {
     "id": "Xlo3qxzc9BM",
     "url": "https://youtube.com/shorts/Xlo3qxzc9BM",
-    "views": 1366,
+    "views": 1367,
     "likes": 79,
     "comments": 3,
     "privacy": "public",
@@ -2252,7 +2252,7 @@
    "yt": {
     "id": "LidsdWBcQg0",
     "url": "https://youtube.com/shorts/LidsdWBcQg0",
-    "views": 147,
+    "views": 148,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2376,7 +2376,7 @@
    "yt": {
     "id": "XQV8va-I5UU",
     "url": "https://youtube.com/shorts/XQV8va-I5UU",
-    "views": 56,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2407,7 +2407,7 @@
    "yt": {
     "id": "u4-_0Y0o38M",
     "url": "https://youtube.com/shorts/u4-_0Y0o38M",
-    "views": 86,
+    "views": 104,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2427,6 +2427,33 @@
    },
    "title": "Do Goldfish Really Have a 3-Second Memory?",
    "duration": 56.5
+  },
+  {
+   "case": "073",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "mBhJNNQcmIU",
+    "url": "https://youtube.com/shorts/mBhJNNQcmIU",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-09T03:04:41Z"
+   },
+   "ig": {
+    "id": "18003502272111298",
+    "url": "https://www.instagram.com/reel/DgtkmRehGgs/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "The Man From Taured: Did a Man From a Country That Doesn't Exist Land in Tokyo?",
+   "duration": 80.7
   },
   {
    "case": "L01",
