@@ -1,0 +1,153 @@
+{
+ "title": "SUGAR & KIDS",
+ "case": "075",
+ "scenes": [
+  {
+   "at": "Sugar",
+   "type": "photo",
+   "photo": "photo-candy.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "CANDY",
+   "stamp": "NOT A SUGAR RUSH",
+   "stamp_at": "found.",
+   "sfx_at": [
+    [
+     "wrapper",
+     "Sugar"
+    ]
+   ]
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 12"
+  },
+  {
+   "at": "strict",
+   "type": "card",
+   "text": "THE STRICT TEST"
+  },
+  {
+   "at": "Some",
+   "type": "photo",
+   "photo": "photo-sugar.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "label": "SUGAR"
+  },
+  {
+   "at": "sweetener.",
+   "type": "card",
+   "text": "OR A\nSUGAR-FREE\nSWEETENER"
+  },
+  {
+   "at": "nobody,",
+   "type": "card",
+   "text": "NOBODY KNEW\nWHO GOT WHICH",
+   "red": true
+  },
+  {
+   "at": "ninetyfive,",
+   "type": "card",
+   "text": "1995 · JAMA",
+   "sub": "JOURNAL OF THE AMERICAN MEDICAL ASSOCIATION",
+   "sfx_at": [
+    [
+     "paper",
+     "ninetyfive,"
+    ]
+   ]
+  },
+  {
+   "at": "conclusion:",
+   "type": "card",
+   "text": "SUGAR DOES\nNOT AFFECT\nBEHAVIOR",
+   "red": true,
+   "stamp": "MYTH",
+   "stamp_at": "thinking."
+  },
+  {
+   "at": "small",
+   "type": "card",
+   "text": "A SMALL EFFECT\nIN SOME KIDS?",
+   "sub": "NOT RULED OUT"
+  },
+  {
+   "at": "convinced?",
+   "type": "card",
+   "text": "WHY ARE\nPARENTS\nSO SURE?"
+  },
+  {
+   "at": "ninetyfour",
+   "type": "card",
+   "text": "1994 EXPERIMENT"
+  },
+  {
+   "at": "told",
+   "type": "card",
+   "text": "\"YOUR SON JUST\nHAD SUGAR\""
+  },
+  {
+   "at": "every",
+   "type": "card",
+   "text": "EVERY BOY:\nSUGAR-FREE",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "every"
+    ]
+   ]
+  },
+  {
+   "at": "hyperactive.",
+   "type": "photo",
+   "photo": "photo-kids.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "label": "PLAYGROUND"
+  },
+  {
+   "at": "criticized",
+   "type": "card",
+   "text": "WATCHED CLOSER\nCRITICIZED\nMORE"
+  },
+  {
+   "at": "eye",
+   "type": "card",
+   "text": "IN THE EYE\nOF THE PARENT",
+   "red": true
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
