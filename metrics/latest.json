@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T21:30:37+00:00",
+ "updated": "2026-12-10T00:29:47+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 18086
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 74,
+  "media_count": 75,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1831,7 +1831,7 @@
     "id": "8p4b3NXAFC4",
     "url": "https://youtube.com/shorts/8p4b3NXAFC4",
     "views": 26,
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-16T22:25:06Z",
@@ -1942,7 +1942,7 @@
    "yt": {
     "id": "cI-F1BLPm8U",
     "url": "https://youtube.com/shorts/cI-F1BLPm8U",
-    "views": 460,
+    "views": 461,
     "likes": 12,
     "comments": 0,
     "privacy": "public",
@@ -2407,7 +2407,7 @@
    "yt": {
     "id": "u4-_0Y0o38M",
     "url": "https://youtube.com/shorts/u4-_0Y0o38M",
-    "views": 109,
+    "views": 110,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2438,7 +2438,7 @@
    "yt": {
     "id": "mBhJNNQcmIU",
     "url": "https://youtube.com/shorts/mBhJNNQcmIU",
-    "views": 28,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2458,6 +2458,33 @@
    },
    "title": "The Man From Taured: Did a Man From a Country That Doesn't Exist Land in Tokyo?",
    "duration": 80.7
+  },
+  {
+   "case": "074",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "0Is5CFplCBI",
+    "url": "https://youtube.com/shorts/0Is5CFplCBI",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-10T00:26:31Z"
+   },
+   "ig": {
+    "id": "17915683854574921",
+    "url": "https://www.instagram.com/reel/Dgv3Sbdow1C/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Could a Penny Dropped From the Empire State Building Kill You?",
+   "duration": 63.0
   },
   {
    "case": "L01",
