@@ -1,0 +1,61 @@
+{
+ "slug": "075-sugar-hyper",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Sugar does not make kids hyper. That's what decades of experiments have found. Myths you were taught in school, part twelve. Scientists tested this the strict way. Some children got sugar. Others got a sugar-free sweetener. And nobody, not the kids, not the parents, not the researchers, knew who got which. In nineteen ninety-five, the Journal of the American Medical Association combined studies like these. The conclusion: sugar does not affect children's behavior or thinking. The authors did say a small effect in some kids couldn't be completely ruled out. So why are so many parents convinced? One experiment from nineteen ninety-four gives a clue. Researchers told some mothers their sons had just had a big dose of sugar. In fact, every boy got a sugar-free drink. The mothers who thought their sons had sugar rated them as more hyperactive. They also watched them more closely and criticized them more. The sugar rush may be in the eye of the parent. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file seventy-five. Because sugar does not make kids hyper.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "candy",
+   "query": "candy sweets assortment colorful",
+   "n": 1
+  },
+  {
+   "slug": "cake",
+   "query": "birthday cake candles children party",
+   "n": 1
+  },
+  {
+   "slug": "sugar",
+   "query": "sugar cubes",
+   "n": 1
+  },
+  {
+   "slug": "kids",
+   "query": "children playing playground running",
+   "n": 1
+  },
+  {
+   "slug": "cotton",
+   "query": "cotton candy fair",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  },
+  {
+   "slug": "wrapper",
+   "text": "candy wrapper crinkle, short",
+   "seconds": 1.2
+  }
+ ]
+}
