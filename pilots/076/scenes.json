@@ -1,0 +1,143 @@
+{
+ "title": "BULLS & RED",
+ "case": "076",
+ "scenes": [
+  {
+   "at": "Bulls",
+   "type": "photo",
+   "photo": "photo-bull.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "BULL",
+   "stamp": "CAN'T SEE RED",
+   "stamp_at": "it."
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 13"
+  },
+  {
+   "at": "Cattle",
+   "type": "card",
+   "text": "2 COLOR\nCONES"
+  },
+  {
+   "at": "Humans",
+   "type": "card",
+   "text": "HUMANS:\n3",
+   "red": true
+  },
+  {
+   "at": "nineteen",
+   "type": "card",
+   "text": "1998 STUDY",
+   "sub": "COWS, GOATS AND SHEEP",
+   "sfx_at": [
+    [
+     "paper",
+     "nineteen"
+    ]
+   ]
+  },
+  {
+   "at": "partly",
+   "type": "photo",
+   "photo": "photo-flag.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "RED?",
+   "fit": "contain"
+  },
+  {
+   "at": "grayish",
+   "type": "card",
+   "text": "DULL AND\nGRAYISH",
+   "red": true
+  },
+  {
+   "at": "Movement.",
+   "type": "card",
+   "text": "MOVEMENT.",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "Movement."
+    ]
+   ]
+  },
+  {
+   "at": "two",
+   "type": "card",
+   "text": "2007\nMYTHBUSTERS"
+  },
+  {
+   "at": "hung",
+   "type": "card",
+   "text": "STILL RED FLAG\nMOVING BLUE FLAG"
+  },
+  {
+   "at": "chased",
+   "type": "card",
+   "text": "CHASED\nTHE BLUE",
+   "red": true
+  },
+  {
+   "at": "three",
+   "type": "card",
+   "text": "DUMMIES IN\nRED, BLUE\nAND WHITE"
+  },
+  {
+   "at": "charged",
+   "type": "card",
+   "text": "CHARGED\nALL THREE",
+   "sub": "NO PREFERENCE FOR RED",
+   "stamp": "MYTH",
+   "stamp_at": "red."
+  },
+  {
+   "at": "bullfight,",
+   "type": "photo",
+   "photo": "photo-cape.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "label": "BULLRING"
+  },
+  {
+   "at": "hide",
+   "type": "card",
+   "text": "THE RED\nHIDES\nTHE BLOOD"
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
