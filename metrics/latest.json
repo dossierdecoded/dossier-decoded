@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T19:15:13+00:00",
+ "updated": "2026-12-11T22:24:51+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 18154
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 76,
+  "media_count": 77,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1410,7 +1410,7 @@
    "yt": {
     "id": "mBhv3oQLIRE",
     "url": "https://youtube.com/shorts/mBhv3oQLIRE",
-    "views": 376,
+    "views": 377,
     "likes": 21,
     "comments": 5,
     "privacy": "public",
@@ -1835,8 +1835,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-16T22:25:06Z",
-    "avg_view_pct": 46.97,
-    "avg_view_sec": 30,
+    "avg_view_pct": 49.79,
+    "avg_view_sec": 32,
     "shares": 0,
     "subs_gained": 0
    },
@@ -1942,7 +1942,7 @@
    "yt": {
     "id": "cI-F1BLPm8U",
     "url": "https://youtube.com/shorts/cI-F1BLPm8U",
-    "views": 464,
+    "views": 466,
     "likes": 13,
     "comments": 0,
     "privacy": "public",
@@ -2412,7 +2412,7 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-07T22:03:21Z",
-    "avg_view_pct": 52.12,
+    "avg_view_pct": 51.24999999999999,
     "avg_view_sec": 29,
     "shares": 0,
     "subs_gained": 0
@@ -2443,8 +2443,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-09T03:04:41Z",
-    "avg_view_pct": 79.2,
-    "avg_view_sec": 64,
+    "avg_view_pct": 70.36,
+    "avg_view_sec": 56,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2473,7 +2473,11 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-10T00:26:31Z"
+    "published": "2026-12-10T00:26:31Z",
+    "avg_view_pct": 68.35,
+    "avg_view_sec": 43,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "17915683854574921",
@@ -2516,6 +2520,33 @@
    },
    "title": "Does Sugar Really Make Kids Hyper?",
    "duration": 63.0
+  },
+  {
+   "case": "076",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "6myPA4ev_MU",
+    "url": "https://youtube.com/shorts/6myPA4ev_MU",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-11T22:03:51Z"
+   },
+   "ig": {
+    "id": "17922144033497213",
+    "url": "https://www.instagram.com/reel/Dg0wkEfIi6i/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Do Bulls Really Hate the Color Red?",
+   "duration": 52.4
   },
   {
    "case": "L01",
@@ -2642,8 +2673,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-10-25T16:13:52Z",
-    "avg_view_pct": 11.94,
-    "avg_view_sec": 53,
+    "avg_view_pct": 11.93,
+    "avg_view_sec": 52,
     "shares": 0,
     "subs_gained": 0
    },
