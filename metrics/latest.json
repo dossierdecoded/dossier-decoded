@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:25:01+00:00",
+ "updated": "2026-12-11T03:01:09+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 18136
@@ -1942,7 +1942,7 @@
    "yt": {
     "id": "cI-F1BLPm8U",
     "url": "https://youtube.com/shorts/cI-F1BLPm8U",
-    "views": 461,
+    "views": 462,
     "likes": 12,
     "comments": 0,
     "privacy": "public",
@@ -2496,7 +2496,7 @@
    "yt": {
     "id": "CH9-YzSL8Nk",
     "url": "https://youtube.com/shorts/CH9-YzSL8Nk",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2505,14 +2505,14 @@
    "ig": {
     "id": "17942137869410021",
     "url": "https://www.instagram.com/reel/DgyL4ocKdra/",
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 0.0
+    "avg_watch_sec": 3.1
    },
    "title": "Does Sugar Really Make Kids Hyper?",
    "duration": 63.0
