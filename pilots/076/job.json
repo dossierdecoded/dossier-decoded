@@ -1,0 +1,56 @@
+{
+ "slug": "076-bulls-red",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Bulls don't hate the color red. They can barely see it. Myths you were taught in school, part thirteen. Cattle have only two kinds of color-detecting cones in their eyes. Humans have three. A nineteen ninety-eight study of cows, goats and sheep confirmed it. That means bulls are partly colorblind, and a bright red cape probably looks dull and grayish to them. So what makes a bull charge? Movement. In two thousand seven, MythBusters put it to the test. They hung a red flag that stayed still and moved a blue one. The bull chased the blue flag and ignored the red one. Then they set up three dummies dressed in red, blue and white. The bull charged all of them. No preference for red. In a bullfight, it's the matador whipping the cape around that draws the charge. The red helps hide the blood. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file seventy-six. Because bulls don't hate the color red.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "bull",
+   "query": "bull portrait head horns",
+   "n": 1
+  },
+  {
+   "slug": "eye",
+   "query": "cow eye close up",
+   "n": 1
+  },
+  {
+   "slug": "cape",
+   "query": "matador muleta red cape",
+   "n": 1
+  },
+  {
+   "slug": "cattle",
+   "query": "cattle herd field",
+   "n": 1
+  },
+  {
+   "slug": "flag",
+   "query": "red flag waving",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}

@@ -449,7 +449,7 @@
    "pillar": "Myth vs fact",
    "format": "case-file",
    "target_seconds": 60,
-   "hints": "History.com; Smithsonian 2022 Veks\u00f8 dating"
+   "hints": "History.com; Smithsonian 2022 Veksø dating"
   },
   {
    "case": "061",
@@ -585,6 +585,15 @@
    "format": "case-file",
    "target_seconds": 55,
    "hints": "JAMA 1995 meta-analysis; Hoover & Milich 1994"
+  },
+  {
+   "case": "076",
+   "slug": "bulls-red",
+   "topic": "Do bulls hate the colour red?",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "Jacobs, Deegan & Neitz 1998 Visual Neuroscience; MythBusters 2007 Red Rag to a Bull"
   },
   {
    "case": "076",
