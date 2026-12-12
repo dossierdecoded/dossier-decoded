@@ -596,6 +596,15 @@
    "hints": "Jacobs, Deegan & Neitz 1998 Visual Neuroscience; MythBusters 2007 Red Rag to a Bull"
   },
   {
+   "case": "077",
+   "slug": "mary-celeste",
+   "topic": "The Mary Celeste ghost ship (1872)",
+   "pillar": "Unsolved",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "RMG, Smithsonian, Wikipedia"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",

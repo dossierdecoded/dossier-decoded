@@ -1,0 +1,56 @@
+{
+ "slug": "077-mary-celeste",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] In eighteen seventy-two, a ship was found drifting in the Atlantic with nobody on board. Her name was the Mary Celeste. On December fourth, sailors from another ship, the Dei Gratia, spotted her near the Azores and rowed over. They found no one. Not the captain, Benjamin Briggs. Not his wife, Sarah. Not their two-year-old daughter, Sophia. Not one of the seven crew. The lifeboat was gone. But the ship could still sail. Her cargo of one thousand seven hundred and one barrels of alcohol was almost untouched. There was food and water for six months. The crew's belongings were still there. The last log entry was dated November twenty-fifth, ten days earlier. A court in Gibraltar looked into mutiny, piracy and insurance fraud, and found no proof of foul play. Some think fumes from the alcohol scared the captain into abandoning ship. Others blame a faulty pump or a storm. Nobody knows. Ten people stepped into a small boat in the middle of the ocean, and were never seen again. What do you think happened? Tell me in the comments. This is Dossier Decoded, case file seventy-seven. Because a ship was found drifting with nobody on board.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "ship",
+   "query": "Mary Celeste brigantine painting",
+   "n": 1
+  },
+  {
+   "slug": "briggs",
+   "query": "Benjamin Spooner Briggs",
+   "n": 1
+  },
+  {
+   "slug": "sarah",
+   "query": "Sarah Elizabeth Briggs Mary Celeste",
+   "n": 1
+  },
+  {
+   "slug": "deigratia",
+   "query": "Dei Gratia brigantine",
+   "n": 1
+  },
+  {
+   "slug": "gibraltar",
+   "query": "Gibraltar harbour 19th century",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}
