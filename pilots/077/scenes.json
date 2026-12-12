@@ -1,0 +1,137 @@
+{
+ "title": "MARY CELESTE",
+ "case": "077",
+ "scenes": [
+  {
+   "at": "In",
+   "type": "photo",
+   "photo": "photo-ship.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "THE SHIP, PAINTED IN 1861",
+   "stamp": "NOBODY ON BOARD",
+   "stamp_at": "board."
+  },
+  {
+   "at": "Her",
+   "type": "card",
+   "text": "THE MARY\nCELESTE",
+   "red": true,
+   "sub": "DECEMBER 4, 1872"
+  },
+  {
+   "at": "They",
+   "type": "card",
+   "text": "NO ONE.",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "They"
+    ]
+   ]
+  },
+  {
+   "at": "captain,",
+   "type": "photo",
+   "photo": "photo-briggs.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "CAPT. BENJAMIN BRIGGS"
+  },
+  {
+   "at": "wife,",
+   "type": "card",
+   "text": "HIS WIFE\nTHEIR DAUGHTER\n7 CREW"
+  },
+  {
+   "at": "lifeboat",
+   "type": "card",
+   "text": "LIFEBOAT:\nGONE",
+   "red": true
+  },
+  {
+   "at": "cargo",
+   "type": "card",
+   "text": "1,701 BARRELS\nOF ALCOHOL",
+   "sub": "ALMOST UNTOUCHED"
+  },
+  {
+   "at": "food",
+   "type": "card",
+   "text": "6 MONTHS\nOF FOOD\nAND WATER"
+  },
+  {
+   "at": "last",
+   "type": "card",
+   "text": "LAST LOG ENTRY:\nNOV 25",
+   "sub": "10 DAYS EARLIER",
+   "sfx_at": [
+    [
+     "paper",
+     "last"
+    ]
+   ]
+  },
+  {
+   "at": "court",
+   "type": "photo",
+   "photo": "photo-gibraltar.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "label": "GIBRALTAR"
+  },
+  {
+   "at": "found",
+   "type": "card",
+   "text": "NO PROOF OF\nFOUL PLAY",
+   "stamp": "UNSOLVED",
+   "stamp_at": "play."
+  },
+  {
+   "at": "fumes",
+   "type": "card",
+   "text": "ALCOHOL FUMES?\nA BAD PUMP?\nA STORM?"
+  },
+  {
+   "at": "Nobody",
+   "type": "card",
+   "text": "NOBODY\nKNOWS.",
+   "red": true
+  },
+  {
+   "at": "Ten",
+   "type": "card",
+   "text": "10 PEOPLE\nNEVER SEEN\nAGAIN"
+  },
+  {
+   "at": "What",
+   "type": "card",
+   "text": "WHAT DO\nYOU THINK\nHAPPENED?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
