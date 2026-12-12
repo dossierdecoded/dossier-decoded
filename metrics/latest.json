@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T22:24:51+00:00",
+ "updated": "2026-12-12T10:16:03+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 18154
+  "views": 18163
  },
  "instagram_account": {
   "followers_count": 14,
@@ -1575,7 +1575,7 @@
    "yt": {
     "id": "3srHzgM77Ik",
     "url": "https://youtube.com/shorts/3srHzgM77Ik",
-    "views": 295,
+    "views": 296,
     "likes": 14,
     "comments": 0,
     "privacy": "public",
@@ -2500,7 +2500,7 @@
    "yt": {
     "id": "CH9-YzSL8Nk",
     "url": "https://youtube.com/shorts/CH9-YzSL8Nk",
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2527,8 +2527,8 @@
    "yt": {
     "id": "6myPA4ev_MU",
     "url": "https://youtube.com/shorts/6myPA4ev_MU",
-    "views": 0,
-    "likes": 0,
+    "views": 57,
+    "likes": 1,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-11T22:03:51Z"
@@ -2536,14 +2536,14 @@
    "ig": {
     "id": "17922144033497213",
     "url": "https://www.instagram.com/reel/Dg0wkEfIi6i/",
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 0.0
+    "avg_watch_sec": 1.6
    },
    "title": "Do Bulls Really Hate the Color Red?",
    "duration": 52.4
