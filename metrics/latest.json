@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T06:38:50+00:00",
+ "updated": "2026-12-14T22:25:38+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 18414
+  "views": 18416
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 77,
+  "media_count": 78,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1835,8 +1835,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-16T22:25:06Z",
-    "avg_view_pct": 49.79,
-    "avg_view_sec": 32,
+    "avg_view_pct": 53.11,
+    "avg_view_sec": 34,
     "shares": 0,
     "subs_gained": 0
    },
@@ -1904,7 +1904,7 @@
    "yt": {
     "id": "slatXkYrKR8",
     "url": "https://youtube.com/shorts/slatXkYrKR8",
-    "views": 30,
+    "views": 31,
     "likes": 1,
     "comments": 1,
     "privacy": "public",
@@ -2327,14 +2327,14 @@
    "ig": {
     "id": "18078668093772900",
     "url": "https://www.instagram.com/reel/Dgiu8MAhj2T/",
-    "views": 27,
-    "reach": 25,
+    "views": 31,
+    "reach": 26,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 2.0
+    "avg_watch_sec": 2.1
    },
    "title": "Did Ben Franklin Want the Turkey as the National Bird?",
    "duration": 57.4
@@ -2358,8 +2358,8 @@
    "ig": {
     "id": "18090968756307464",
     "url": "https://www.instagram.com/reel/DglyTJfx6O5/",
-    "views": 112,
-    "reach": 97,
+    "views": 113,
+    "reach": 98,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2438,7 +2438,7 @@
    "yt": {
     "id": "mBhJNNQcmIU",
     "url": "https://youtube.com/shorts/mBhJNNQcmIU",
-    "views": 41,
+    "views": 42,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2531,30 +2531,57 @@
    "yt": {
     "id": "6myPA4ev_MU",
     "url": "https://youtube.com/shorts/6myPA4ev_MU",
-    "views": 246,
+    "views": 242,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-11T22:03:51Z",
-    "avg_view_pct": 35.7,
-    "avg_view_sec": 18,
+    "avg_view_pct": 31.47,
+    "avg_view_sec": 16,
     "shares": 0,
     "subs_gained": 0
    },
    "ig": {
     "id": "17922144033497213",
     "url": "https://www.instagram.com/reel/Dg0wkEfIi6i/",
-    "views": 4,
-    "reach": 2,
+    "views": 5,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 2.1
+    "avg_watch_sec": 2.3
    },
    "title": "Do Bulls Really Hate the Color Red?",
    "duration": 52.4
+  },
+  {
+   "case": "077",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "E8PqOQBPUa0",
+    "url": "https://youtube.com/shorts/E8PqOQBPUa0",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-14T22:05:25Z"
+   },
+   "ig": {
+    "id": "18658751452016686",
+    "url": "https://www.instagram.com/reel/Dg8fH2QsO5c/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "What Happened to the Crew of the Mary Celeste?",
+   "duration": 65.0
   },
   {
    "case": "L01",
