@@ -1,0 +1,130 @@
+{
+ "title": "OSTRICHES",
+ "case": "078",
+ "scenes": [
+  {
+   "at": "Ostriches",
+   "type": "photo",
+   "photo": "photo-ostrich.jpg",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "OSTRICH",
+   "stamp": "NOT IN THE SAND",
+   "stamp_at": "breathe."
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 14"
+  },
+  {
+   "at": "idea",
+   "type": "card",
+   "text": "2,000\nYEARS OLD"
+  },
+  {
+   "at": "Pliny",
+   "type": "card",
+   "text": "PLINY\nTHE ELDER",
+   "sub": "ROMAN WRITER, 1ST CENTURY",
+   "sfx_at": [
+    [
+     "paper",
+     "Pliny"
+    ]
+   ]
+  },
+  {
+   "at": "watch",
+   "type": "card",
+   "text": "WHAT FOOLED\nPEOPLE",
+   "red": true
+  },
+  {
+   "at": "build",
+   "type": "card",
+   "text": "NO NESTS\nIN TREES"
+  },
+  {
+   "at": "dig",
+   "type": "card",
+   "text": "A HOLE IN\nTHE GROUND"
+  },
+  {
+   "at": "lay",
+   "type": "photo",
+   "photo": "photo-nest.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "OSTRICH EGG",
+   "fit": "contain"
+  },
+  {
+   "at": "Several",
+   "type": "card",
+   "text": "SEVERAL TIMES\nA DAY",
+   "sub": "THEY TURN THE EGGS"
+  },
+  {
+   "at": "far",
+   "type": "card",
+   "text": "FROM FAR AWAY:\nHEAD \"BURIED\"",
+   "red": true
+  },
+  {
+   "at": "danger",
+   "type": "card",
+   "text": "DANGER?\nLIE FLAT",
+   "sub": "HEAD AND NECK ON THE GROUND"
+  },
+  {
+   "at": "runs.",
+   "type": "card",
+   "text": "USUALLY:\nRUN.",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "runs."
+    ]
+   ]
+  },
+  {
+   "at": "fastest",
+   "type": "card",
+   "text": "FASTEST BIRD\nON LAND"
+  },
+  {
+   "at": "kick",
+   "type": "card",
+   "text": "A KICK THAT\nCAN KILL\nA LION",
+   "red": true,
+   "stamp": "MYTH",
+   "stamp_at": "lion."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
