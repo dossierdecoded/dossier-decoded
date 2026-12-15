@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T03:06:00+00:00",
+ "updated": "2026-12-15T22:26:41+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 18416
+  "views": 18491
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 78,
+  "media_count": 79,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1916,8 +1916,8 @@
       "at": "2026-11-24T22:09:28Z"
      }
     ],
-    "avg_view_pct": 55.02,
-    "avg_view_sec": 36,
+    "avg_view_pct": 56.940000000000005,
+    "avg_view_sec": 37,
     "shares": 0,
     "subs_gained": 0
    },
@@ -1942,7 +1942,7 @@
    "yt": {
     "id": "cI-F1BLPm8U",
     "url": "https://youtube.com/shorts/cI-F1BLPm8U",
-    "views": 466,
+    "views": 468,
     "likes": 13,
     "comments": 0,
     "privacy": "public",
@@ -2358,14 +2358,14 @@
    "ig": {
     "id": "18090968756307464",
     "url": "https://www.instagram.com/reel/DglyTJfx6O5/",
-    "views": 113,
-    "reach": 98,
+    "views": 114,
+    "reach": 99,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 4.6
+    "avg_watch_sec": 4.7
    },
    "title": "Do We Really Only Use 10% of Our Brain?",
    "duration": 63.8
@@ -2389,8 +2389,8 @@
    "ig": {
     "id": "18136874716599319",
     "url": "https://www.instagram.com/reel/Dgn4hgEgoAh/",
-    "views": 3,
-    "reach": 2,
+    "views": 6,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2412,7 +2412,7 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-07T22:03:21Z",
-    "avg_view_pct": 51.24999999999999,
+    "avg_view_pct": 52.2,
     "avg_view_sec": 29,
     "shares": 0,
     "subs_gained": 0
@@ -2438,7 +2438,7 @@
    "yt": {
     "id": "mBhJNNQcmIU",
     "url": "https://youtube.com/shorts/mBhJNNQcmIU",
-    "views": 44,
+    "views": 46,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2536,8 +2536,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-11T22:03:51Z",
-    "avg_view_pct": 31.47,
-    "avg_view_sec": 16,
+    "avg_view_pct": 32.97,
+    "avg_view_sec": 17,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2562,8 +2562,8 @@
    "yt": {
     "id": "E8PqOQBPUa0",
     "url": "https://youtube.com/shorts/E8PqOQBPUa0",
-    "views": 12,
-    "likes": 0,
+    "views": 106,
+    "likes": 2,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-14T22:05:25Z"
@@ -2571,17 +2571,44 @@
    "ig": {
     "id": "18658751452016686",
     "url": "https://www.instagram.com/reel/Dg8fH2QsO5c/",
-    "views": 11,
-    "reach": 7,
+    "views": 14,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 1.3
+    "avg_watch_sec": 7.0
    },
    "title": "What Happened to the Crew of the Mary Celeste?",
    "duration": 65.0
+  },
+  {
+   "case": "078",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "dTZssCNYG9A",
+    "url": "https://youtube.com/shorts/dTZssCNYG9A",
+    "views": 1,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-15T22:03:01Z"
+   },
+   "ig": {
+    "id": "17909875128349531",
+    "url": "https://www.instagram.com/reel/Dg_Dnu4z-Pi/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Do Ostriches Really Bury Their Heads in the Sand?",
+   "duration": 55.7
   },
   {
    "case": "L01",
@@ -2784,8 +2811,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-11-08T17:03:26Z",
-    "avg_view_pct": 19.16,
-    "avg_view_sec": 79,
+    "avg_view_pct": 18.91,
+    "avg_view_sec": 78,
     "shares": 0,
     "subs_gained": 0
    },
