@@ -605,6 +605,15 @@
    "hints": "RMG, Smithsonian, Wikipedia"
   },
   {
+   "case": "078",
+   "slug": "ostrich-head",
+   "topic": "Do ostriches bury their heads in the sand?",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 55,
+   "hints": "San Diego Zoo; Live Science; McGill OSS"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
