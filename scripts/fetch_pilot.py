@@ -148,7 +148,10 @@ def _():
         q = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=60, params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
             "gsrsearch": c["query"], "gsrlimit": 15, "prop": "imageinfo",
-            "iiprop": "url|extmetadata|size", "iiurlwidth": 1600}).json()
+            "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
+        if q.status_code != 200 or "query" not in q.text[:2000]:
+            errors.append(f"commons API {q.status_code}: {q.text[:300]}")
+        q = q.json() if q.headers.get("content-type", "").startswith("application/json") else {}
         pages = sorted(q.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         for p in pages:
             if p["title"] in seen or p["title"].lower().endswith((".pdf", ".djvu", ".tif", ".tiff", ".webm", ".ogv")): continue
