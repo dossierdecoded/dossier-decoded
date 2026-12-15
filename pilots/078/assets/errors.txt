@@ -1,8 +1,11 @@
-[commons]
-Traceback (most recent call last):
-  File "/home/runner/work/dossier-decoded/dossier-decoded/scripts/fetch_pilot.py", line 32, in deco
-    fn()
-  File "/home/runner/work/dossier-decoded/dossier-decoded/scripts/fetch_pilot.py", line 143, in _
-    slugs = {c["slug"] for c in JOB.get("commons", [])}
-                                ^^^^^^^
-AttributeError: 'list' object has no attribute 'get'
+commons API 200: {"error":{"code":"cirrussearch-too-busy-error","info":"Search is currently too busy. Please try again later.","*":"See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce
+
+commons: nothing usable for Struthio camelus #1
+
+commons API 200: {"error":{"code":"cirrussearch-too-busy-error","info":"Search is currently too busy. Please try again later.","*":"See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce
+
+commons: nothing usable for Struthio camelus eggs #1
+
+commons API 200: {"error":{"code":"cirrussearch-too-busy-error","info":"Search is currently too busy. Please try again later.","*":"See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce
+
+commons: nothing usable for ostrich #1
