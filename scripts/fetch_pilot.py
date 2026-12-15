@@ -145,10 +145,13 @@ def _():
     seen = {x["title"] for x in lic}
     for c in JOB.get("commons", []):
       for k in range(c.get("n", 1)):
-        q = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=60, params={
+        for _try in range(6):
+          q = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=60, params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
             "gsrsearch": c["query"], "gsrlimit": 15, "prop": "imageinfo",
             "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
+          if "too-busy" not in q.text[:500] and q.status_code != 429: break
+          import time; time.sleep(30 * (_try + 1))
         if q.status_code != 200 or "query" not in q.text[:2000]:
             errors.append(f"commons API {q.status_code}: {q.text[:300]}")
         q = q.json() if q.headers.get("content-type", "").startswith("application/json") else {}
