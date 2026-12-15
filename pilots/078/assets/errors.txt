@@ -1,9 +1,8 @@
-commons: nothing usable for ostrich head close up #1
-
-commons: nothing usable for ostrich nest eggs #1
-
-commons: nothing usable for Pliny the Elder #1
-
-commons: nothing usable for ostrich running #1
-
-commons: nothing usable for ostrich lying ground #1
+[commons]
+Traceback (most recent call last):
+  File "/home/runner/work/dossier-decoded/dossier-decoded/scripts/fetch_pilot.py", line 32, in deco
+    fn()
+  File "/home/runner/work/dossier-decoded/dossier-decoded/scripts/fetch_pilot.py", line 143, in _
+    slugs = {c["slug"] for c in JOB.get("commons", [])}
+                                ^^^^^^^
+AttributeError: 'list' object has no attribute 'get'
