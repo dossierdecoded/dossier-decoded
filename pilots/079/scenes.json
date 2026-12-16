@@ -1,0 +1,140 @@
+{
+ "title": "FLANNAN ISLES",
+ "case": "079",
+ "scenes": [
+  {
+   "at": "In",
+   "type": "photo",
+   "photo": "photo-keepers.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "EILEAN MOR, FLANNAN ISLES",
+   "stamp": "NEVER FOUND",
+   "stamp_at": "found."
+  },
+  {
+   "at": "island",
+   "type": "card",
+   "text": "EILEAN MOR",
+   "sub": "OUTER HEBRIDES, SCOTLAND"
+  },
+  {
+   "at": "barely",
+   "type": "card",
+   "text": "LIT FOR\nBARELY\nA YEAR"
+  },
+  {
+   "at": "fifteenth,",
+   "type": "card",
+   "text": "DEC 15, 1900:\nTHE LIGHT\nIS OUT",
+   "red": true
+  },
+  {
+   "at": "couldn't",
+   "type": "card",
+   "text": "RELIEF BOAT:\nDEC 26"
+  },
+  {
+   "at": "Joseph",
+   "type": "photo",
+   "photo": "photo-lighthouse.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "THE LIGHTHOUSE"
+  },
+  {
+   "at": "beds",
+   "type": "card",
+   "text": "BEDS UNMADE\nCLOCK STOPPED"
+  },
+  {
+   "at": "lamps",
+   "type": "card",
+   "text": "LAMPS CLEANED\nAND REFILLED"
+  },
+  {
+   "at": "oilskins,",
+   "type": "card",
+   "text": "ONE COAT\nLEFT BEHIND",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "oilskins,"
+    ]
+   ]
+  },
+  {
+   "at": "James",
+   "type": "card",
+   "text": "DUCAT\nMARSHALL\nMACARTHUR"
+  },
+  {
+   "at": "gone.",
+   "type": "card",
+   "text": "ALL THREE\nGONE.",
+   "red": true
+  },
+  {
+   "at": "slate",
+   "type": "card",
+   "text": "LAST ENTRY:\nDEC 15",
+   "sfx_at": [
+    [
+     "paper",
+     "slate"
+    ]
+   ]
+  },
+  {
+   "at": "investigator",
+   "type": "photo",
+   "photo": "photo-landing.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "label": "LANDING STEPS TODAY"
+  },
+  {
+   "at": "concluded",
+   "type": "card",
+   "text": "SWEPT AWAY\nBY A WAVE?"
+  },
+  {
+   "at": "coat",
+   "type": "card",
+   "text": "WHY LEAVE\nA COAT?",
+   "red": true,
+   "stamp": "UNSOLVED",
+   "stamp_at": "rules."
+  },
+  {
+   "at": "What",
+   "type": "card",
+   "text": "WHAT DO\nYOU THINK\nHAPPENED?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
