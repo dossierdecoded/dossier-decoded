@@ -614,6 +614,15 @@
    "hints": "San Diego Zoo; Live Science; McGill OSS"
   },
   {
+   "case": "079",
+   "slug": "flannan-isles",
+   "topic": "The Flannan Isles lighthouse keepers (1900)",
+   "pillar": "Unsolved",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "National Records of Scotland; Wikipedia"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",

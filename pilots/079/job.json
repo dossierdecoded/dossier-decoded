@@ -1,0 +1,51 @@
+{
+ "slug": "079-flannan-isles",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] In December nineteen hundred, three lighthouse keepers vanished from a tiny island off Scotland. They were never found. The island is Eilean Mor, in the Flannan Isles. Its lighthouse had been working for barely a year. On the night of December fifteenth, a passing steamer saw that the light was out. But the relief boat couldn't get there until December twenty-sixth. A keeper named Joseph Moore went ashore alone. The gate and the door were shut. The beds were unmade. The clock had stopped. The lamps had been cleaned and refilled. And one set of oilskins, the keepers' waterproof coats, was still hanging inside. James Ducat. Thomas Marshall. Donald MacArthur. All three were gone. The last entries on the slate were from December fifteenth. The official investigator found storm damage at the west landing, where heavy equipment had been ripped away. He concluded the men were probably swept off the rocks by a huge wave. But that doesn't explain why one man left his coat behind, or why all three would go out at once, breaking the rules. What do you think happened? Tell me in the comments. This is Dossier Decoded, case file seventy-nine. Because three lighthouse keepers vanished and were never found.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "lighthouse",
+   "query": "Flannan Isles lighthouse",
+   "n": 1
+  },
+  {
+   "slug": "island",
+   "query": "Eilean Mor Flannan",
+   "n": 1
+  },
+  {
+   "slug": "keepers",
+   "query": "Flannan Isles keepers 1900",
+   "n": 1
+  },
+  {
+   "slug": "landing",
+   "query": "Flannan Isles landing stairway",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}
