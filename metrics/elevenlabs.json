@@ -1,4 +1,4 @@
 {
  "error": 401,
- "body": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission user_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"d8befd8758aca70c1caa74be8e291229\"}}"
+ "body": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission user_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"41bcd7532238728e67057460eb020968\"}}"
 }
