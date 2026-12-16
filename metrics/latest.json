@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T15:51:31+00:00",
+ "updated": "2026-12-16T22:25:19+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 18530
+  "views": 18582
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 79,
+  "media_count": 80,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -2438,13 +2438,13 @@
    "yt": {
     "id": "mBhJNNQcmIU",
     "url": "https://youtube.com/shorts/mBhJNNQcmIU",
-    "views": 46,
+    "views": 47,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-09T03:04:41Z",
-    "avg_view_pct": 70.36,
-    "avg_view_sec": 56,
+    "avg_view_pct": 64.92,
+    "avg_view_sec": 52,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2562,11 +2562,15 @@
    "yt": {
     "id": "E8PqOQBPUa0",
     "url": "https://youtube.com/shorts/E8PqOQBPUa0",
-    "views": 132,
-    "likes": 2,
+    "views": 142,
+    "likes": 3,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-14T22:05:25Z"
+    "published": "2026-12-14T22:05:25Z",
+    "avg_view_pct": 106.23,
+    "avg_view_sec": 70,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18658751452016686",
@@ -2589,7 +2593,7 @@
    "yt": {
     "id": "dTZssCNYG9A",
     "url": "https://youtube.com/shorts/dTZssCNYG9A",
-    "views": 33,
+    "views": 40,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2609,6 +2613,33 @@
    },
    "title": "Do Ostriches Really Bury Their Heads in the Sand?",
    "duration": 55.7
+  },
+  {
+   "case": "079",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "SRUP4GE16TU",
+    "url": "https://youtube.com/shorts/SRUP4GE16TU",
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-16T22:03:39Z"
+   },
+   "ig": {
+    "id": "18121272017032205",
+    "url": "https://www.instagram.com/reel/DhBoizuCFvR/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "What Happened to the Flannan Isles Lighthouse Keepers?",
+   "duration": 83.5
   },
   {
    "case": "L01",
