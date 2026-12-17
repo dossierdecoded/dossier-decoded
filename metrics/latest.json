@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T07:43:08+00:00",
+ "updated": "2026-12-17T14:50:14+00:00",
  "youtube_channel": {
-  "subscribers": 511,
+  "subscribers": 512,
   "views": 18603
  },
  "instagram_account": {
@@ -2593,7 +2593,7 @@
    "yt": {
     "id": "dTZssCNYG9A",
     "url": "https://youtube.com/shorts/dTZssCNYG9A",
-    "views": 48,
+    "views": 51,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2620,8 +2620,8 @@
    "yt": {
     "id": "SRUP4GE16TU",
     "url": "https://youtube.com/shorts/SRUP4GE16TU",
-    "views": 89,
-    "likes": 0,
+    "views": 175,
+    "likes": 2,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-16T22:03:39Z"
@@ -2629,14 +2629,14 @@
    "ig": {
     "id": "18121272017032205",
     "url": "https://www.instagram.com/reel/DhBoizuCFvR/",
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 1.1
+    "avg_watch_sec": 2.4
    },
    "title": "What Happened to the Flannan Isles Lighthouse Keepers?",
    "duration": 83.5
