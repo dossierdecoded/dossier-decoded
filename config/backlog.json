@@ -623,6 +623,15 @@
    "hints": "National Records of Scotland; Wikipedia"
   },
   {
+   "case": "080",
+   "slug": "bats-blind",
+   "topic": "Are bats blind?",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 55,
+   "hints": "USGS; Live Science; Max Planck"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",

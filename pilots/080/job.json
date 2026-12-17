@@ -1,0 +1,46 @@
+{
+ "slug": "080-bats-blind",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Bats are not blind. Every bat species can see. Myths you were taught in school, part fifteen. There are more than thirteen hundred kinds of bats. Not one of them is blind. Small insect-eating bats have tiny eyes, but their vision is very sensitive, built to see in light we would call pitch black. They also use echolocation. They shout sounds too high for us to hear and listen for the echoes. That's how they catch insects in the dark. But many fruit bats don't echolocate at all. They find food by sight and smell. Their eyes are large, and some can even see ultraviolet light, which we can't. Scientists have also found color-detecting cells in the eyes of many bats. Research shows some bats will switch from sound to sight when there's enough light. So where did blind as a bat come from? Probably from watching bats fly at night, swerving and darting in ways that look clumsy to us. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file eighty. Because bats are not blind.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "fruitbat",
+   "query": "flying fox fruit bat face",
+   "n": 1
+  },
+  {
+   "slug": "bat",
+   "query": "bat flying night",
+   "n": 1
+  },
+  {
+   "slug": "eye",
+   "query": "Egyptian fruit bat",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}
