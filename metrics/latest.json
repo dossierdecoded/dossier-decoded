@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T19:33:13+00:00",
+ "updated": "2026-12-17T23:03:08+00:00",
  "youtube_channel": {
-  "subscribers": 512,
+  "subscribers": 511,
   "views": 18749
  },
  "instagram_account": {
@@ -2567,8 +2567,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-14T22:05:25Z",
-    "avg_view_pct": 106.23,
-    "avg_view_sec": 70,
+    "avg_view_pct": 71.53,
+    "avg_view_sec": 47,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2593,11 +2593,15 @@
    "yt": {
     "id": "dTZssCNYG9A",
     "url": "https://youtube.com/shorts/dTZssCNYG9A",
-    "views": 53,
+    "views": 54,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-15T22:03:01Z"
+    "published": "2026-12-15T22:03:01Z",
+    "avg_view_pct": 171.75,
+    "avg_view_sec": 96,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "17909875128349531",
@@ -2620,7 +2624,7 @@
    "yt": {
     "id": "SRUP4GE16TU",
     "url": "https://youtube.com/shorts/SRUP4GE16TU",
-    "views": 228,
+    "views": 303,
     "likes": 4,
     "comments": 0,
     "privacy": "public",
@@ -2629,14 +2633,14 @@
    "ig": {
     "id": "18121272017032205",
     "url": "https://www.instagram.com/reel/DhBoizuCFvR/",
-    "views": 4,
-    "reach": 5,
+    "views": 5,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 2.1
+    "avg_watch_sec": 1.8
    },
    "title": "What Happened to the Flannan Isles Lighthouse Keepers?",
    "duration": 83.5
