@@ -1,0 +1,124 @@
+{
+ "title": "BATS",
+ "case": "080",
+ "scenes": [
+  {
+   "at": "Bats",
+   "type": "photo",
+   "photo": "photo-eye.jpg",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "label": "EGYPTIAN FRUIT BAT",
+   "stamp": "NOT BLIND",
+   "stamp_at": "see."
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 15"
+  },
+  {
+   "at": "thirteen",
+   "type": "card",
+   "text": "1,300+\nSPECIES"
+  },
+  {
+   "at": "Not",
+   "type": "card",
+   "text": "NOT ONE\nIS BLIND",
+   "red": true
+  },
+  {
+   "at": "tiny",
+   "type": "card",
+   "text": "TINY EYES\nVERY SENSITIVE"
+  },
+  {
+   "at": "echolocation.",
+   "type": "photo",
+   "photo": "photo-bat.jpg",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "CATCHING AN INSECT"
+  },
+  {
+   "at": "listen",
+   "type": "card",
+   "text": "SOUND TOO HIGH\nFOR US TO HEAR"
+  },
+  {
+   "at": "fruit",
+   "type": "photo",
+   "photo": "photo-fruitbat.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "FLYING FOX",
+   "fit": "contain"
+  },
+  {
+   "at": "sight",
+   "type": "card",
+   "text": "SIGHT\nAND SMELL",
+   "red": true
+  },
+  {
+   "at": "ultraviolet",
+   "type": "card",
+   "text": "THEY SEE\nULTRAVIOLET",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "ultraviolet"
+    ]
+   ]
+  },
+  {
+   "at": "color-detecting",
+   "type": "card",
+   "text": "COLOR CELLS\nIN THEIR EYES"
+  },
+  {
+   "at": "switch",
+   "type": "card",
+   "text": "SOUND\n→ SIGHT"
+  },
+  {
+   "at": "blind",
+   "type": "card",
+   "text": "\"BLIND AS\nA BAT\"?",
+   "stamp": "MYTH",
+   "stamp_at": "us."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
