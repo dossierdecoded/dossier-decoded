@@ -632,6 +632,15 @@
    "hints": "USGS; Live Science; Max Planck"
   },
   {
+   "case": "081",
+   "slug": "kaspar-hauser",
+   "topic": "Kaspar Hauser, the boy from nowhere (1828)",
+   "pillar": "Unsolved",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "Wikipedia; Univ. of Leicester 2024; CNN 2024"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",

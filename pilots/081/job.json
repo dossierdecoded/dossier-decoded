@@ -1,0 +1,51 @@
+{
+ "slug": "081-kaspar-hauser",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] In eighteen twenty-eight, a teenage boy walked into Nuremberg out of nowhere, holding a letter. Nobody ever found out who he was. His name was Kaspar Hauser. He could barely speak. The unsigned letter said a stranger had raised him in secret since he was a baby. Later, Kaspar said he had spent his whole childhood alone in a dark cell, with a man he never saw bringing him bread and water. Was it true? Some believed he was a stolen prince of Baden, hidden away so others could take the throne. Others thought he was a fraud. Then, in eighteen thirty-three, Kaspar came home with a deep stab wound. He said a stranger had stabbed him in a park. Three days later, he died. Some think he stabbed himself and it went too far. His gravestone reads: Here lies Kaspar Hauser, riddle of his time. His birth unknown, his death mysterious. In two thousand twenty-four, DNA tests finally ruled out the prince theory. But that only answered who he wasn't. Who was he? Tell me in the comments. This is Dossier Decoded, case file eighty-one. Because a boy walked out of nowhere, and nobody ever found out who he was.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "kaspar",
+   "query": "Kaspar Hauser portrait",
+   "n": 1
+  },
+  {
+   "slug": "nuremberg",
+   "query": "Nuremberg Unschlittplatz",
+   "n": 1
+  },
+  {
+   "slug": "letter",
+   "query": "Kaspar Hauser Brief",
+   "n": 1
+  },
+  {
+   "slug": "grave",
+   "query": "Kaspar Hauser Grab Ansbach",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}
