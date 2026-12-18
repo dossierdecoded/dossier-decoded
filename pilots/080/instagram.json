@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "call": "POST /17841422360455121/media",
+      "status": 200,
+      "body": "{\"id\":\"18141293611745349\"}"
+    },
+    {
+      "call": "GET /18141293611745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18141293611745349\"}"
+    },
+    {
+      "call": "GET /18141293611745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18141293611745349\"}"
+    },
+    {
+      "call": "GET /18141293611745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18141293611745349\"}"
+    },
+    {
+      "call": "GET /18141293611745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18141293611745349\"}"
+    },
+    {
+      "call": "GET /18141293611745349",
+      "status": 200,
+      "body": "{\"status_code\":\"FINISHED\",\"status\":\"FINISHED\",\"id\":\"18141293611745349\"}"
+    },
+    {
+      "call": "POST /17841422360455121/media_publish",
+      "status": 200,
+      "body": "{\"id\":\"17965415127267916\"}"
+    },
+    {
+      "call": "GET /17965415127267916",
+      "status": 200,
+      "body": "{\"permalink\":\"https:\\/\\/www.instagram.com\\/reel\\/DhEkelntZNf\\/\",\"id\":\"17965415127267916\"}"
+    }
+  ],
+  "username": "dossierdecoded",
+  "media_id": "17965415127267916",
+  "permalink": "https://www.instagram.com/reel/DhEkelntZNf/"
+}
