@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:25:53+00:00",
+ "updated": "2026-12-18T22:59:36+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19112
@@ -2682,7 +2682,7 @@
    "yt": {
     "id": "mLDSUlEBYeM",
     "url": "https://youtube.com/shorts/mLDSUlEBYeM",
-    "views": 8,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2691,14 +2691,14 @@
    "ig": {
     "id": "17895718068460428",
     "url": "https://www.instagram.com/reel/DhGyHtiB6-O/",
-    "views": 0,
-    "reach": 0,
+    "views": 16,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 0.0
+    "avg_watch_sec": 10.4
    },
    "title": "Who Was Kaspar Hauser, the Boy Who Came From Nowhere?",
    "duration": 67.3
