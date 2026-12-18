@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T14:38:57+00:00",
+ "updated": "2026-12-18T19:27:54+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 18941
+  "views": 19112
  },
  "instagram_account": {
   "followers_count": 14,
@@ -2066,7 +2066,7 @@
    "yt": {
     "id": "KcUSGEhvcpg",
     "url": "https://youtube.com/shorts/KcUSGEhvcpg",
-    "views": 38,
+    "views": 39,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
@@ -2624,7 +2624,7 @@
    "yt": {
     "id": "SRUP4GE16TU",
     "url": "https://youtube.com/shorts/SRUP4GE16TU",
-    "views": 481,
+    "views": 493,
     "likes": 7,
     "comments": 0,
     "privacy": "public",
@@ -2651,7 +2651,7 @@
    "yt": {
     "id": "OLsuwggIizk",
     "url": "https://youtube.com/shorts/OLsuwggIizk",
-    "views": 28,
+    "views": 48,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2660,14 +2660,14 @@
    "ig": {
     "id": "17965415127267916",
     "url": "https://www.instagram.com/reel/DhEkelntZNf/",
-    "views": 80,
-    "reach": 81,
+    "views": 83,
+    "reach": 86,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "avg_watch_sec": 7.3
+    "avg_watch_sec": 7.0
    },
    "title": "Are Bats Really Blind?",
    "duration": 57.0
