@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T23:03:08+00:00",
+ "updated": "2026-12-18T01:29:27+00:00",
  "youtube_channel": {
   "subscribers": 511,
   "views": 18749
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 80,
+  "media_count": 81,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1293,7 +1293,7 @@
    "yt": {
     "id": "Wk5cAeDhyD4",
     "url": "https://youtube.com/shorts/Wk5cAeDhyD4",
-    "views": 156,
+    "views": 157,
     "likes": 8,
     "comments": 0,
     "privacy": "public",
@@ -2624,8 +2624,8 @@
    "yt": {
     "id": "SRUP4GE16TU",
     "url": "https://youtube.com/shorts/SRUP4GE16TU",
-    "views": 303,
-    "likes": 4,
+    "views": 356,
+    "likes": 5,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-16T22:03:39Z"
@@ -2644,6 +2644,33 @@
    },
    "title": "What Happened to the Flannan Isles Lighthouse Keepers?",
    "duration": 83.5
+  },
+  {
+   "case": "080",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "OLsuwggIizk",
+    "url": "https://youtube.com/shorts/OLsuwggIizk",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-18T01:25:29Z"
+   },
+   "ig": {
+    "id": "17965415127267916",
+    "url": "https://www.instagram.com/reel/DhEkelntZNf/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Are Bats Really Blind?",
+   "duration": 57.0
   },
   {
    "case": "L01",
