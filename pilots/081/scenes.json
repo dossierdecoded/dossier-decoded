@@ -1,0 +1,141 @@
+{
+ "title": "KASPAR HAUSER",
+ "case": "081",
+ "scenes": [
+  {
+   "at": "In",
+   "type": "photo",
+   "photo": "photo-kaspar.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "label": "KASPAR HAUSER, DRAWING",
+   "stamp": "IDENTITY UNKNOWN",
+   "stamp_at": "was."
+  },
+  {
+   "at": "name",
+   "type": "card",
+   "text": "KASPAR\nHAUSER",
+   "red": true,
+   "sub": "NUREMBERG, MAY 26, 1828"
+  },
+  {
+   "at": "barely",
+   "type": "card",
+   "text": "COULD BARELY\nSPEAK"
+  },
+  {
+   "at": "unsigned",
+   "type": "photo",
+   "photo": "photo-letter.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "A NOTE HE CARRIED, 1828",
+   "fit": "contain",
+   "sfx_at": [
+    [
+     "paper",
+     "unsigned"
+    ]
+   ]
+  },
+  {
+   "at": "dark",
+   "type": "card",
+   "text": "ALONE IN\nA DARK CELL",
+   "red": true
+  },
+  {
+   "at": "bread",
+   "type": "card",
+   "text": "BREAD\nAND WATER"
+  },
+  {
+   "at": "prince",
+   "type": "card",
+   "text": "A STOLEN\nPRINCE?"
+  },
+  {
+   "at": "fraud.",
+   "type": "card",
+   "text": "OR A\nFRAUD?",
+   "red": true
+  },
+  {
+   "at": "thirtythree,",
+   "type": "card",
+   "text": "1833"
+  },
+  {
+   "at": "stab",
+   "type": "card",
+   "text": "STABBED",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "stab"
+    ]
+   ]
+  },
+  {
+   "at": "died.",
+   "type": "card",
+   "text": "3 DAYS LATER:\nDEAD"
+  },
+  {
+   "at": "himself",
+   "type": "card",
+   "text": "SELF-INFLICTED?"
+  },
+  {
+   "at": "gravestone",
+   "type": "photo",
+   "photo": "photo-grave.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "HIS GRAVE, ANSBACH"
+  },
+  {
+   "at": "riddle",
+   "type": "card",
+   "text": "\"RIDDLE OF\nHIS TIME\""
+  },
+  {
+   "at": "DNA",
+   "type": "card",
+   "text": "2024 DNA:\nNOT A PRINCE",
+   "stamp": "UNSOLVED",
+   "stamp_at": "wasn't."
+  },
+  {
+   "at": "Who",
+   "type": "card",
+   "text": "WHO\nWAS HE?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
