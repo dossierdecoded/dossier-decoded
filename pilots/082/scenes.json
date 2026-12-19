@@ -1,0 +1,136 @@
+{
+ "title": "CHAMELEONS",
+ "case": "082",
+ "scenes": [
+  {
+   "at": "Chameleons",
+   "type": "photo",
+   "photo": "photo-dark.jpg",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "label": "VEILED CHAMELEON",
+   "stamp": "NOT COPYING",
+   "stamp_at": "happens."
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 16"
+  },
+  {
+   "at": "already",
+   "type": "photo",
+   "photo": "photo-chameleon.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "ALREADY CAMOUFLAGED"
+  },
+  {
+   "at": "Mood.",
+   "type": "card",
+   "text": "MOOD.",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "Mood."
+    ]
+   ]
+  },
+  {
+   "at": "panther",
+   "type": "photo",
+   "photo": "photo-panther.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "MALE PANTHER CHAMELEON",
+   "fit": "contain"
+  },
+  {
+   "at": "rival",
+   "type": "card",
+   "text": "GREEN → YELLOW\n→ ORANGE",
+   "sub": "IN A COUPLE OF MINUTES"
+  },
+  {
+   "at": "females",
+   "type": "card",
+   "text": "SHOWING OFF\nTO FEMALES"
+  },
+  {
+   "at": "stressed",
+   "type": "card",
+   "text": "STRESSED?\nTURNS DARK",
+   "red": true
+  },
+  {
+   "at": "temperature.",
+   "type": "card",
+   "text": "TEMPERATURE"
+  },
+  {
+   "at": "pigment",
+   "type": "card",
+   "text": "MOVING\nPIGMENT?"
+  },
+  {
+   "at": "fifteen,",
+   "type": "card",
+   "text": "2015 · GENEVA",
+   "sfx_at": [
+    [
+     "paper",
+     "fifteen,"
+    ]
+   ]
+  },
+  {
+   "at": "crystals.",
+   "type": "card",
+   "text": "TINY\nCRYSTALS",
+   "red": true
+  },
+  {
+   "at": "spacing",
+   "type": "card",
+   "text": "NEW SPACING,\nNEW COLOR"
+  },
+  {
+   "at": "copying",
+   "type": "card",
+   "text": "BLENDING IN\n≠ COPYING",
+   "stamp": "MYTH",
+   "stamp_at": "them."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
