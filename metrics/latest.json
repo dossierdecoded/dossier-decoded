@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:35:04+00:00",
+ "updated": "2026-12-19T23:42:39+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19366
@@ -2686,7 +2686,7 @@
    "yt": {
     "id": "mLDSUlEBYeM",
     "url": "https://youtube.com/shorts/mLDSUlEBYeM",
-    "views": 149,
+    "views": 150,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2722,14 +2722,14 @@
    "ig": {
     "id": "17913790650351688",
     "url": "https://www.instagram.com/reel/DhJVJq_MVKy/",
-    "views": 1,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 0.0
+    "avg_watch_sec": 0.9
    },
    "title": "Do Chameleons Really Change Color to Match Their Background?",
    "duration": 64.6
