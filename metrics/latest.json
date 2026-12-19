@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:20:40+00:00",
+ "updated": "2026-12-19T13:29:34+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19211
@@ -2345,7 +2345,7 @@
    "yt": {
     "id": "XFDJowTAKkk",
     "url": "https://youtube.com/shorts/XFDJowTAKkk",
-    "views": 73,
+    "views": 74,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2655,7 +2655,7 @@
    "yt": {
     "id": "OLsuwggIizk",
     "url": "https://youtube.com/shorts/OLsuwggIizk",
-    "views": 55,
+    "views": 59,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2682,8 +2682,8 @@
    "yt": {
     "id": "mLDSUlEBYeM",
     "url": "https://youtube.com/shorts/mLDSUlEBYeM",
-    "views": 83,
-    "likes": 1,
+    "views": 149,
+    "likes": 2,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-18T22:03:44Z"
@@ -2691,14 +2691,14 @@
    "ig": {
     "id": "17895718068460428",
     "url": "https://www.instagram.com/reel/DhGyHtiB6-O/",
-    "views": 53,
-    "reach": 44,
+    "views": 105,
+    "reach": 95,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 8.7
+    "avg_watch_sec": 13.1
    },
    "title": "Who Was Kaspar Hauser, the Boy Who Came From Nowhere?",
    "duration": 67.3
