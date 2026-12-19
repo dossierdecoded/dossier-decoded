@@ -1,0 +1,46 @@
+{
+ "slug": "082-chameleon-colour",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Chameleons don't change color to match their background. Put one on a chessboard and nothing happens. Myths you were taught in school, part sixteen. Most chameleons are already green or brown, so they blend in without trying. Their brightest color changes are about something else. Mood. A male panther chameleon facing a rival can flash from green to yellow and orange in a couple of minutes. Males show off to females the same way. A stressed or beaten chameleon turns dark. Color also helps with temperature. Darker skin soaks up more heat on a cold morning. And for years, people thought chameleons did all this by moving pigment around in their skin. In twenty fifteen, scientists in Geneva found the real trick. Under the skin is a layer of cells packed with tiny crystals. By changing the spacing between those crystals, the chameleon changes which colors of light bounce back. So yes, chameleons blend in, but they aren't copying what's around them. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file eighty-two. Because chameleons don't change color to match their background.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "panther",
+   "query": "Furcifer pardalis male",
+   "n": 1
+  },
+  {
+   "slug": "chameleon",
+   "query": "chameleon branch green",
+   "n": 1
+  },
+  {
+   "slug": "dark",
+   "query": "Chamaeleo calyptratus",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}

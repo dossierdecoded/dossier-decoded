@@ -641,6 +641,15 @@
    "hints": "Wikipedia; Univ. of Leicester 2024; CNN 2024"
   },
   {
+   "case": "082",
+   "slug": "chameleon-colour",
+   "topic": "Do chameleons change colour to match their background?",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 55,
+   "hints": "Teyssier et al. 2015 Nat Commun; UNIGE"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
