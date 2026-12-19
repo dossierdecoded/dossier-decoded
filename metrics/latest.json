@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T20:49:08+00:00",
+ "updated": "2026-12-19T22:25:09+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19366
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 82,
+  "media_count": 83,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -2696,7 +2696,7 @@
     "id": "17895718068460428",
     "url": "https://www.instagram.com/reel/DhGyHtiB6-O/",
     "views": 106,
-    "reach": 96,
+    "reach": 97,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2706,6 +2706,33 @@
    },
    "title": "Who Was Kaspar Hauser, the Boy Who Came From Nowhere?",
    "duration": 67.3
+  },
+  {
+   "case": "082",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "aSH64geY4P8",
+    "url": "https://youtube.com/shorts/aSH64geY4P8",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-19T21:48:21Z"
+   },
+   "ig": {
+    "id": "17913790650351688",
+    "url": "https://www.instagram.com/reel/DhJVJq_MVKy/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Do Chameleons Really Change Color to Match Their Background?",
+   "duration": 64.6
   },
   {
    "case": "L01",
