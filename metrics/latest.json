@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:48:47+00:00",
+ "updated": "2026-12-19T20:49:08+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19366
@@ -2288,7 +2288,7 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-02T23:14:33Z",
-    "avg_view_pct": 49.4,
+    "avg_view_pct": 49.28,
     "avg_view_sec": 28,
     "shares": 0,
     "subs_gained": 1
@@ -2598,8 +2598,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-15T22:03:01Z",
-    "avg_view_pct": 118.38,
-    "avg_view_sec": 66,
+    "avg_view_pct": 114.3,
+    "avg_view_sec": 64,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2629,10 +2629,10 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-16T22:03:39Z",
-    "avg_view_pct": 139.03,
-    "avg_view_sec": 116,
+    "avg_view_pct": 98.78,
+    "avg_view_sec": 82,
     "shares": 0,
-    "subs_gained": 0
+    "subs_gained": 1
    },
    "ig": {
     "id": "18121272017032205",
@@ -2655,17 +2655,21 @@
    "yt": {
     "id": "OLsuwggIizk",
     "url": "https://youtube.com/shorts/OLsuwggIizk",
-    "views": 59,
+    "views": 58,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-18T01:25:29Z"
+    "published": "2026-12-18T01:25:29Z",
+    "avg_view_pct": 36.77,
+    "avg_view_sec": 20,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "17965415127267916",
     "url": "https://www.instagram.com/reel/DhEkelntZNf/",
     "views": 88,
-    "reach": 91,
+    "reach": 92,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -2682,7 +2686,7 @@
    "yt": {
     "id": "mLDSUlEBYeM",
     "url": "https://youtube.com/shorts/mLDSUlEBYeM",
-    "views": 145,
+    "views": 149,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2691,14 +2695,14 @@
    "ig": {
     "id": "17895718068460428",
     "url": "https://www.instagram.com/reel/DhGyHtiB6-O/",
-    "views": 105,
-    "reach": 95,
+    "views": 106,
+    "reach": 96,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 13.1
+    "avg_watch_sec": 13.0
    },
    "title": "Who Was Kaspar Hauser, the Boy Who Came From Nowhere?",
    "duration": 67.3
