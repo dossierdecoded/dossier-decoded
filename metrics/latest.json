@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:32:20+00:00",
+ "updated": "2026-12-20T23:02:47+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19373
@@ -2629,8 +2629,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-16T22:03:39Z",
-    "avg_view_pct": 98.78,
-    "avg_view_sec": 82,
+    "avg_view_pct": 93.68,
+    "avg_view_sec": 78,
     "shares": 0,
     "subs_gained": 1
    },
@@ -2655,15 +2655,15 @@
    "yt": {
     "id": "OLsuwggIizk",
     "url": "https://youtube.com/shorts/OLsuwggIizk",
-    "views": 58,
+    "views": 57,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-18T01:25:29Z",
-    "avg_view_pct": 36.77,
-    "avg_view_sec": 20,
+    "avg_view_pct": 39.85,
+    "avg_view_sec": 22,
     "shares": 0,
-    "subs_gained": 0
+    "subs_gained": 1
    },
    "ig": {
     "id": "17965415127267916",
@@ -2686,11 +2686,15 @@
    "yt": {
     "id": "mLDSUlEBYeM",
     "url": "https://youtube.com/shorts/mLDSUlEBYeM",
-    "views": 160,
+    "views": 163,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-18T22:03:44Z"
+    "published": "2026-12-18T22:03:44Z",
+    "avg_view_pct": 85.11,
+    "avg_view_sec": 57,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "17895718068460428",
