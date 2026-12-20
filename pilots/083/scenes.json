@@ -1,0 +1,144 @@
+{
+ "title": "VOYNICH",
+ "case": "083",
+ "scenes": [
+  {
+   "at": "There",
+   "type": "photo",
+   "photo": "photo-text.jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "label": "A PAGE OF THE MANUSCRIPT",
+   "stamp": "UNREADABLE",
+   "stamp_at": "read."
+  },
+  {
+   "at": "called",
+   "type": "card",
+   "text": "THE VOYNICH\nMANUSCRIPT",
+   "red": true
+  },
+  {
+   "at": "two",
+   "type": "card",
+   "text": "~240 PAGES"
+  },
+  {
+   "at": "alphabet",
+   "type": "card",
+   "text": "AN ALPHABET\nFOUND NOWHERE\nELSE",
+   "red": true
+  },
+  {
+   "at": "Plants",
+   "type": "photo",
+   "photo": "photo-plant.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "UNKNOWN PLANTS"
+  },
+  {
+   "at": "Star",
+   "type": "photo",
+   "photo": "photo-stars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "STAR CHARTS",
+   "fit": "contain"
+  },
+  {
+   "at": "naked",
+   "type": "card",
+   "text": "BATHERS IN\nGREEN POOLS"
+  },
+  {
+   "at": "nineteen",
+   "type": "photo",
+   "photo": "photo-wilfrid.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "WILFRID VOYNICH",
+   "sfx_at": [
+    [
+     "paper",
+     "nineteen"
+    ]
+   ]
+  },
+  {
+   "at": "never",
+   "type": "card",
+   "text": "HE NEVER\nCRACKED IT",
+   "red": true
+  },
+  {
+   "at": "Codebreakers",
+   "type": "card",
+   "text": "WWII\nCODEBREAKERS\nFAILED TOO"
+  },
+  {
+   "at": "carbon-dated",
+   "type": "card",
+   "text": "CARBON-DATED:\nEARLY 1400s",
+   "sfx_at": [
+    [
+     "hit",
+     "carbon-dated"
+    ]
+   ]
+  },
+  {
+   "at": "fake.",
+   "type": "card",
+   "text": "NOT A\nMODERN FAKE"
+  },
+  {
+   "at": "code.",
+   "type": "card",
+   "text": "A CODE?\nA LOST LANGUAGE?\nA HOAX?"
+  },
+  {
+   "at": "Yale.",
+   "type": "card",
+   "text": "YALE\nMS 408",
+   "sub": "EVERY PAGE IS ONLINE",
+   "stamp": "UNSOLVED",
+   "stamp_at": "online."
+  },
+  {
+   "at": "Can",
+   "type": "card",
+   "text": "CAN YOU\nREAD IT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
