@@ -1,0 +1,56 @@
+{
+ "slug": "083-voynich",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] There is a six-hundred-year-old book that nobody on Earth can read. It's called the Voynich manuscript. It has about two hundred and forty pages, written by hand in an alphabet that appears nowhere else. No one knows who wrote it, or what language it's in. It's full of drawings. Plants that botanists can't identify. Star charts. Pages of small naked women bathing in green pools connected by strange tubes. In nineteen twelve, a book dealer named Wilfrid Voynich found it in a chest of old books near Rome. He spent the rest of his life trying to understand it. He never did. Codebreakers have tried too, including some of the experts who cracked enemy codes in the Second World War. They failed. In two thousand eleven, scientists carbon-dated its pages to the early fourteen hundreds. So it's not a modern fake. Some say it's a code. Some say it's a lost language. Some say it's a medieval hoax, filled with meaningless writing to fool a rich buyer. It sits today in a library at Yale. You can look at every page online. Can you read it? Tell me in the comments. This is Dossier Decoded, case file eighty-three. Because there is a six-hundred-year-old book that nobody on Earth can read.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "plant",
+   "query": "Voynich Manuscript plant",
+   "n": 1
+  },
+  {
+   "slug": "bath",
+   "query": "Voynich Manuscript balneological",
+   "n": 1
+  },
+  {
+   "slug": "stars",
+   "query": "Voynich Manuscript astronomical",
+   "n": 1
+  },
+  {
+   "slug": "wilfrid",
+   "query": "Wilfrid Voynich",
+   "n": 1
+  },
+  {
+   "slug": "text",
+   "query": "Voynich Manuscript text page",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}

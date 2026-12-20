@@ -650,6 +650,15 @@
    "hints": "Teyssier et al. 2015 Nat Commun; UNIGE"
   },
   {
+   "case": "083",
+   "slug": "voynich",
+   "topic": "The Voynich manuscript",
+   "pillar": "Unsolved",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "Univ. of Arizona 2011; Beinecke; Wikipedia"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
