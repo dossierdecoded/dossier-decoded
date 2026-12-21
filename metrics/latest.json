@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:22:58+00:00",
+ "updated": "2026-12-21T18:05:22+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19381
@@ -531,7 +531,13 @@
     "comments": 1,
     "privacy": "public",
     "published": "2026-10-09T21:22:48Z",
-    "comment_text": [],
+    "comment_text": [
+     {
+      "author": "@larontaylor5727",
+      "text": "They hit the firmament",
+      "at": "2026-11-03T22:58:32Z"
+     }
+    ],
     "avg_view_pct": 66.4,
     "avg_view_sec": 43,
     "shares": 0,
