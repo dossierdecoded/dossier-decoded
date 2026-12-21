@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T18:05:22+00:00",
+ "updated": "2026-12-21T22:25:07+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 19381
+  "views": 19384
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 83,
+  "media_count": 84,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -2350,7 +2350,7 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-06T02:30:03Z",
-    "avg_view_pct": 36.72,
+    "avg_view_pct": 36.14,
     "avg_view_sec": 23,
     "shares": 0,
     "subs_gained": 0
@@ -2691,8 +2691,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-18T22:03:44Z",
-    "avg_view_pct": 85.11,
-    "avg_view_sec": 57,
+    "avg_view_pct": 80.25,
+    "avg_view_sec": 54,
     "shares": 0,
     "subs_gained": 0
    },
@@ -2721,7 +2721,11 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-19T21:48:21Z"
+    "published": "2026-12-19T21:48:21Z",
+    "avg_view_pct": 86.15,
+    "avg_view_sec": 56,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "17913790650351688",
@@ -2737,6 +2741,33 @@
    },
    "title": "Do Chameleons Really Change Color to Match Their Background?",
    "duration": 64.6
+  },
+  {
+   "case": "083",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "rDT_6u7eN_A",
+    "url": "https://youtube.com/shorts/rDT_6u7eN_A",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-21T22:04:12Z"
+   },
+   "ig": {
+    "id": "18435711052156072",
+    "url": "https://www.instagram.com/reel/DhOgk63hoNU/",
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Why Can't Anyone Read the Voynich Manuscript?",
+   "duration": 65.4
   },
   {
    "case": "L01",
