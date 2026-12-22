@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T07:17:09+00:00",
+ "updated": "2026-12-22T15:14:01+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 19384
+  "views": 19383
  },
  "instagram_account": {
   "followers_count": 14,
@@ -2438,7 +2438,7 @@
    "yt": {
     "id": "mBhJNNQcmIU",
     "url": "https://youtube.com/shorts/mBhJNNQcmIU",
-    "views": 47,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2748,7 +2748,7 @@
    "yt": {
     "id": "rDT_6u7eN_A",
     "url": "https://youtube.com/shorts/rDT_6u7eN_A",
-    "views": 203,
+    "views": 245,
     "likes": 6,
     "comments": 1,
     "privacy": "public",
@@ -2764,14 +2764,14 @@
    "ig": {
     "id": "18435711052156072",
     "url": "https://www.instagram.com/reel/DhOgk63hoNU/",
-    "views": 79,
-    "reach": 52,
+    "views": 80,
+    "reach": 54,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "avg_watch_sec": 10.4
+    "avg_watch_sec": 10.3
    },
    "title": "Why Can't Anyone Read the Voynich Manuscript?",
    "duration": 65.4
