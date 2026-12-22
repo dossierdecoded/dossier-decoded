@@ -1,0 +1,135 @@
+{
+ "title": "POINSETTIAS",
+ "case": "084",
+ "scenes": [
+  {
+   "at": "Poinsettias",
+   "type": "photo",
+   "photo": "photo-poinsettia.jpg",
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "label": "POINSETTIAS",
+   "stamp": "NOT DEADLY",
+   "stamp_at": "ago."
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 17"
+  },
+  {
+   "at": "nineteen",
+   "type": "photo",
+   "photo": "photo-shafter.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "HONOLULU, 1910s",
+   "fit": "contain"
+  },
+  {
+   "at": "blamed",
+   "type": "card",
+   "text": "BLAMED ON\nA LEAF",
+   "red": true
+  },
+  {
+   "at": "confirmed.",
+   "type": "card",
+   "text": "NEVER\nCONFIRMED"
+  },
+  {
+   "at": "forty-four",
+   "type": "card",
+   "text": "1944 BOOK:\n\"POISONOUS\"",
+   "sfx_at": [
+    [
+     "paper",
+     "forty-four"
+    ]
+   ]
+  },
+  {
+   "at": "ninety-six,",
+   "type": "card",
+   "text": "1996 STUDY"
+  },
+  {
+   "at": "twenty-two",
+   "type": "card",
+   "text": "22,793\nCASES"
+  },
+  {
+   "at": "died.",
+   "type": "card",
+   "text": "DEATHS:\n0",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "died."
+    ]
+   ]
+  },
+  {
+   "at": "doctor.",
+   "type": "card",
+   "text": "MOST NEVER\nSAW A DOCTOR"
+  },
+  {
+   "at": "five",
+   "type": "card",
+   "text": "~500\nLEAVES",
+   "sub": "FOR A 50 LB CHILD"
+  },
+  {
+   "at": "eat",
+   "type": "photo",
+   "photo": "photo-display.jpg",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "A POINSETTIA \"TREE\""
+  },
+  {
+   "at": "sap",
+   "type": "card",
+   "text": "SAP CAN\nIRRITATE SKIN"
+  },
+  {
+   "at": "cats",
+   "type": "card",
+   "text": "PETS:\nMILD,\nNOT DEADLY",
+   "stamp": "MYTH",
+   "stamp_at": "deadly."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
