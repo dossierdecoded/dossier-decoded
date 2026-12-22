@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:57:40+00:00",
+ "updated": "2026-12-22T07:17:09+00:00",
  "youtube_channel": {
   "subscribers": 512,
   "views": 19384
@@ -2283,7 +2283,7 @@
    "yt": {
     "id": "unHzkETCYSw",
     "url": "https://youtube.com/shorts/unHzkETCYSw",
-    "views": 863,
+    "views": 865,
     "likes": 17,
     "comments": 0,
     "privacy": "public",
@@ -2314,7 +2314,7 @@
    "yt": {
     "id": "0FVGCWcFRfw",
     "url": "https://youtube.com/shorts/0FVGCWcFRfw",
-    "views": 43,
+    "views": 48,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2345,7 +2345,7 @@
    "yt": {
     "id": "XFDJowTAKkk",
     "url": "https://youtube.com/shorts/XFDJowTAKkk",
-    "views": 76,
+    "views": 78,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2376,7 +2376,7 @@
    "yt": {
     "id": "XQV8va-I5UU",
     "url": "https://youtube.com/shorts/XQV8va-I5UU",
-    "views": 56,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2407,7 +2407,7 @@
    "yt": {
     "id": "u4-_0Y0o38M",
     "url": "https://youtube.com/shorts/u4-_0Y0o38M",
-    "views": 110,
+    "views": 111,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2469,7 +2469,7 @@
    "yt": {
     "id": "0Is5CFplCBI",
     "url": "https://youtube.com/shorts/0Is5CFplCBI",
-    "views": 13,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2500,7 +2500,7 @@
    "yt": {
     "id": "CH9-YzSL8Nk",
     "url": "https://youtube.com/shorts/CH9-YzSL8Nk",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2531,7 +2531,7 @@
    "yt": {
     "id": "6myPA4ev_MU",
     "url": "https://youtube.com/shorts/6myPA4ev_MU",
-    "views": 241,
+    "views": 242,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2562,7 +2562,7 @@
    "yt": {
     "id": "E8PqOQBPUa0",
     "url": "https://youtube.com/shorts/E8PqOQBPUa0",
-    "views": 144,
+    "views": 145,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
@@ -2593,7 +2593,7 @@
    "yt": {
     "id": "dTZssCNYG9A",
     "url": "https://youtube.com/shorts/dTZssCNYG9A",
-    "views": 54,
+    "views": 55,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2624,7 +2624,7 @@
    "yt": {
     "id": "SRUP4GE16TU",
     "url": "https://youtube.com/shorts/SRUP4GE16TU",
-    "views": 533,
+    "views": 534,
     "likes": 7,
     "comments": 0,
     "privacy": "public",
@@ -2655,7 +2655,7 @@
    "yt": {
     "id": "OLsuwggIizk",
     "url": "https://youtube.com/shorts/OLsuwggIizk",
-    "views": 57,
+    "views": 58,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2686,7 +2686,7 @@
    "yt": {
     "id": "mLDSUlEBYeM",
     "url": "https://youtube.com/shorts/mLDSUlEBYeM",
-    "views": 164,
+    "views": 165,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2717,7 +2717,7 @@
    "yt": {
     "id": "aSH64geY4P8",
     "url": "https://youtube.com/shorts/aSH64geY4P8",
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2748,23 +2748,30 @@
    "yt": {
     "id": "rDT_6u7eN_A",
     "url": "https://youtube.com/shorts/rDT_6u7eN_A",
-    "views": 17,
-    "likes": 2,
-    "comments": 0,
+    "views": 203,
+    "likes": 6,
+    "comments": 1,
     "privacy": "public",
-    "published": "2026-12-21T22:04:12Z"
+    "published": "2026-12-21T22:04:12Z",
+    "comment_text": [
+     {
+      "author": "@brianlegates9602",
+      "text": "What it is the eldest joke ?",
+      "at": "2026-12-22T02:12:12Z"
+     }
+    ]
    },
    "ig": {
     "id": "18435711052156072",
     "url": "https://www.instagram.com/reel/DhOgk63hoNU/",
-    "views": 73,
-    "reach": 47,
+    "views": 79,
+    "reach": 52,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "avg_watch_sec": 10.9
+    "avg_watch_sec": 10.4
    },
    "title": "Why Can't Anyone Read the Voynich Manuscript?",
    "duration": 65.4
