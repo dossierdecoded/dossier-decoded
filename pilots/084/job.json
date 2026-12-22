@@ -1,0 +1,51 @@
+{
+ "slug": "084-poinsettia",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Poinsettias are not deadly. That Christmas warning started with one rumor, more than a hundred years ago. Myths you were taught in school, part seventeen. In nineteen nineteen, the two-year-old child of an army officer in Hawaii died, and people blamed a poinsettia leaf. It was never confirmed. But the story spread, and in nineteen forty-four a book on poisonous plants listed the poinsettia as deadly. Scientists have been trying to undo that ever since. In nineteen ninety-six, researchers went through more than twenty-two thousand poinsettia cases reported to American poison control centers. Almost all involved children. Not one person died. Most never even needed a doctor. One estimate says a fifty-pound child would have to eat around five hundred leaves just to reach the doses tested on lab animals. That doesn't mean you should eat it. The milky sap can irritate skin, and chewing the leaves can cause a stomach ache or vomiting. It's the same for cats and dogs: mild, not deadly. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file eighty-four. Because poinsettias are not deadly.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "poinsettia",
+   "query": "Euphorbia pulcherrima red",
+   "n": 1
+  },
+  {
+   "slug": "shafter",
+   "query": "Fort Shafter Honolulu",
+   "n": 1
+  },
+  {
+   "slug": "sap",
+   "query": "Euphorbia pulcherrima latex",
+   "n": 1
+  },
+  {
+   "slug": "display",
+   "query": "poinsettia Christmas display",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}

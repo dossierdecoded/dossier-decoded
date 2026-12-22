@@ -659,6 +659,15 @@
    "hints": "Univ. of Arizona 2011; Beinecke; Wikipedia"
   },
   {
+   "case": "084",
+   "slug": "poinsettia",
+   "topic": "Are poinsettias deadly poisonous?",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 55,
+   "hints": "Krenzelok 1996 Am J Emerg Med; NYBG; POISINDEX via Snopes"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
