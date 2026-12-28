@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T07:16:54+00:00",
+ "updated": "2026-12-28T17:05:32+00:00",
  "youtube_channel": {
   "subscribers": 512,
-  "views": 19667
+  "views": 19668
  },
  "instagram_account": {
   "followers_count": 15,
-  "media_count": 84,
+  "media_count": 85,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -1138,7 +1138,7 @@
    "yt": {
     "id": "p0gwVuirHqk",
     "url": "https://youtube.com/shorts/p0gwVuirHqk",
-    "views": 122,
+    "views": 124,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -2607,7 +2607,7 @@
     "id": "17909875128349531",
     "url": "https://www.instagram.com/reel/Dg_Dnu4z-Pi/",
     "views": 10,
-    "reach": 7,
+    "reach": 8,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -2779,6 +2779,33 @@
    },
    "title": "Why Can't Anyone Read the Voynich Manuscript?",
    "duration": 65.4
+  },
+  {
+   "case": "084",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "ZxfR2U34Su4",
+    "url": "https://youtube.com/shorts/ZxfR2U34Su4",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-28T16:59:40Z"
+   },
+   "ig": {
+    "id": "18165601972517815",
+    "url": "https://www.instagram.com/reel/Dhf_V2nN80j/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Are Poinsettias Really Poisonous?",
+   "duration": 63.8
   },
   {
    "case": "L01",
