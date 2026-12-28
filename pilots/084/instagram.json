@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "call": "GET /18143205961745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18143205961745349\"}"
+    },
+    {
+      "call": "GET /18143205961745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18143205961745349\"}"
+    },
+    {
+      "call": "GET /18143205961745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18143205961745349\"}"
+    },
+    {
+      "call": "GET /18143205961745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18143205961745349\"}"
+    },
+    {
+      "call": "GET /18143205961745349",
+      "status": 200,
+      "body": "{\"status_code\":\"IN_PROGRESS\",\"status\":\"IN_PROGRESS\",\"id\":\"18143205961745349\"}"
+    },
+    {
+      "call": "GET /18143205961745349",
+      "status": 200,
+      "body": "{\"status_code\":\"FINISHED\",\"status\":\"FINISHED\",\"id\":\"18143205961745349\"}"
+    },
+    {
+      "call": "POST /17841422360455121/media_publish",
+      "status": 200,
+      "body": "{\"id\":\"18165601972517815\"}"
+    },
+    {
+      "call": "GET /18165601972517815",
+      "status": 200,
+      "body": "{\"permalink\":\"https:\\/\\/www.instagram.com\\/reel\\/Dhf_V2nN80j\\/\",\"id\":\"18165601972517815\"}"
+    }
+  ],
+  "username": "dossierdecoded",
+  "media_id": "18165601972517815",
+  "permalink": "https://www.instagram.com/reel/Dhf_V2nN80j/"
+}
