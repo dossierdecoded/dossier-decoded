@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T17:03:50+00:00",
+ "updated": "2026-12-29T17:50:48+00:00",
  "youtube_channel": {
   "subscribers": 513,
   "views": 19731
  },
  "instagram_account": {
   "followers_count": 15,
-  "media_count": 85,
+  "media_count": 86,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -2786,7 +2786,7 @@
    "yt": {
     "id": "ZxfR2U34Su4",
     "url": "https://youtube.com/shorts/ZxfR2U34Su4",
-    "views": 68,
+    "views": 66,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
@@ -2806,6 +2806,33 @@
    },
    "title": "Are Poinsettias Really Poisonous?",
    "duration": 63.8
+  },
+  {
+   "case": "085",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "S6xh1GtLXlY",
+    "url": "https://youtube.com/shorts/S6xh1GtLXlY",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2026-12-29T17:47:18Z"
+   },
+   "ig": {
+    "id": "18136138531851597",
+    "url": "https://www.instagram.com/reel/DhipehByZw-/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "What Happened to the Crew of the Carroll A. Deering?",
+   "duration": 69.3
   },
   {
    "case": "L01",
