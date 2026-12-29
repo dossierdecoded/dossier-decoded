@@ -1,0 +1,51 @@
+{
+ "slug": "085-carroll-deering",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] In nineteen twenty-one, a giant sailing ship ran aground off North Carolina with all her sails up and not one person on board. She was the Carroll A. Deering, a five-masted schooner heading home from Brazil and Barbados. On January thirty-first, a Coast Guard lookout at Cape Hatteras spotted her stuck on the Diamond Shoals. Rough seas kept rescuers away for four days. When they finally climbed aboard, the crew of eleven was gone. So were the lifeboats, the logbook, and the crew's personal things. A few days earlier, a lightship had seen her pass. A man on deck shouted that they'd lost their anchors in a storm. The keeper noticed the crew milling around where they normally weren't allowed. Then, a message in a bottle washed up, saying the ship had been captured. It turned out to be a hoax. The United States government investigated pirates, mutiny, even Soviet agents. They never found an answer. Eleven men vanished, and the ship sailed on without them. What do you think happened? Tell me in the comments. This is Dossier Decoded, case file eighty-five. Because a ship ran aground with all her sails up and not one person on board.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "deering",
+   "query": "Carroll A. Deering",
+   "n": 1
+  },
+  {
+   "slug": "hatteras",
+   "query": "Cape Hatteras Lighthouse",
+   "n": 1
+  },
+  {
+   "slug": "lightship",
+   "query": "Cape Lookout lightship",
+   "n": 1
+  },
+  {
+   "slug": "shoals",
+   "query": "Diamond Shoals",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}

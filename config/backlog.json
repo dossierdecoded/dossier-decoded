@@ -668,6 +668,15 @@
    "hints": "Krenzelok 1996 Am J Emerg Med; NYBG; POISINDEX via Snopes"
   },
   {
+   "case": "085",
+   "slug": "carroll-deering",
+   "topic": "The Carroll A. Deering ghost ship (1921)",
+   "pillar": "Unsolved",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "NPS Cape Hatteras; USCG; NC DNCR"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
