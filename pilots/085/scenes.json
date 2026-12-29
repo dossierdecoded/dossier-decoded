@@ -1,0 +1,123 @@
+{
+ "title": "CARROLL A. DEERING",
+ "case": "085",
+ "scenes": [
+  {
+   "at": "In",
+   "type": "photo",
+   "photo": "photo-deering.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "label": "THE DEERING'S LAUNCH, 1919",
+   "stamp": "NOBODY ON BOARD",
+   "stamp_at": "board."
+  },
+  {
+   "at": "She",
+   "type": "card",
+   "text": "CARROLL A.\nDEERING",
+   "red": true,
+   "sub": "FIVE-MASTED SCHOONER"
+  },
+  {
+   "at": "thirty-first,",
+   "type": "card",
+   "text": "JAN 31, 1921",
+   "sub": "DIAMOND SHOALS, CAPE HATTERAS"
+  },
+  {
+   "at": "four",
+   "type": "card",
+   "text": "4 DAYS\nTO REACH HER"
+  },
+  {
+   "at": "eleven",
+   "type": "card",
+   "text": "CREW OF 11:\nGONE",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "eleven"
+    ]
+   ]
+  },
+  {
+   "at": "lifeboats,",
+   "type": "card",
+   "text": "NO LIFEBOATS\nNO LOGBOOK\nNO BELONGINGS"
+  },
+  {
+   "at": "lightship",
+   "type": "photo",
+   "photo": "photo-lightship.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "SEEN FROM A LIGHTSHIP, JAN 1921",
+   "fit": "contain"
+  },
+  {
+   "at": "anchors",
+   "type": "card",
+   "text": "\"WE LOST\nOUR ANCHORS\""
+  },
+  {
+   "at": "milling",
+   "type": "card",
+   "text": "CREW WHERE\nTHEY SHOULDN'T\nBE",
+   "red": true
+  },
+  {
+   "at": "bottle",
+   "type": "card",
+   "text": "A MESSAGE\nIN A BOTTLE",
+   "sfx_at": [
+    [
+     "paper",
+     "bottle"
+    ]
+   ]
+  },
+  {
+   "at": "hoax.",
+   "type": "card",
+   "text": "A HOAX.",
+   "red": true
+  },
+  {
+   "at": "pirates,",
+   "type": "card",
+   "text": "PIRATES?\nMUTINY?\nSOVIETS?"
+  },
+  {
+   "at": "answer.",
+   "type": "card",
+   "text": "NO ANSWER",
+   "stamp": "UNSOLVED",
+   "stamp_at": "them."
+  },
+  {
+   "at": "What",
+   "type": "card",
+   "text": "WHAT DO\nYOU THINK\nHAPPENED?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
