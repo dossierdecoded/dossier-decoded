@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:50:48+00:00",
+ "updated": "2026-12-29T22:49:51+00:00",
  "youtube_channel": {
   "subscribers": 513,
   "views": 19731
@@ -2438,7 +2438,7 @@
    "yt": {
     "id": "mBhJNNQcmIU",
     "url": "https://youtube.com/shorts/mBhJNNQcmIU",
-    "views": 51,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
@@ -2786,7 +2786,7 @@
    "yt": {
     "id": "ZxfR2U34Su4",
     "url": "https://youtube.com/shorts/ZxfR2U34Su4",
-    "views": 66,
+    "views": 70,
     "likes": 3,
     "comments": 0,
     "privacy": "public",
@@ -2813,8 +2813,8 @@
    "yt": {
     "id": "S6xh1GtLXlY",
     "url": "https://youtube.com/shorts/S6xh1GtLXlY",
-    "views": 0,
-    "likes": 0,
+    "views": 22,
+    "likes": 1,
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-29T17:47:18Z"
@@ -2822,14 +2822,14 @@
    "ig": {
     "id": "18136138531851597",
     "url": "https://www.instagram.com/reel/DhipehByZw-/",
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "avg_watch_sec": 0.0
+    "avg_watch_sec": 0.6
    },
    "title": "What Happened to the Crew of the Carroll A. Deering?",
    "duration": 69.3
