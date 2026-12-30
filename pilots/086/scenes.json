@@ -1,0 +1,136 @@
+{
+ "title": "SWALLOWED GUM",
+ "case": "086",
+ "scenes": [
+  {
+   "at": "Swallowed",
+   "type": "photo",
+   "photo": "photo-gum.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "label": "A WALL OF CHEWED GUM",
+   "stamp": "NOT 7 YEARS",
+   "stamp_at": "days."
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 18"
+  },
+  {
+   "at": "digest",
+   "type": "card",
+   "text": "YOU CAN'T\nDIGEST GUM",
+   "red": true
+  },
+  {
+   "at": "rubbery",
+   "type": "photo",
+   "photo": "photo-chicle.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "SAPODILLA, THE ORIGINAL GUM TREE"
+  },
+  {
+   "at": "sugar",
+   "type": "card",
+   "text": "SUGAR: ABSORBED\nGUM BASE: NOT"
+  },
+  {
+   "at": "myth",
+   "type": "card",
+   "text": "WHERE THE\nMYTH CAME FROM"
+  },
+  {
+   "at": "Corn,",
+   "type": "card",
+   "text": "CORN\nSEEDS\nPOPCORN",
+   "sub": "NOT FULLY DIGESTED EITHER"
+  },
+  {
+   "at": "pushes",
+   "type": "card",
+   "text": "YOUR GUT\nPUSHES IT\nALONG",
+   "red": true
+  },
+  {
+   "at": "almost",
+   "type": "card",
+   "text": "OLD GUM?\nALMOST NEVER",
+   "sfx_at": [
+    [
+     "hit",
+     "almost"
+    ]
+   ]
+  },
+  {
+   "at": "risk.",
+   "type": "card",
+   "text": "ONE REAL\nRISK",
+   "red": true
+  },
+  {
+   "at": "ninety-eight,",
+   "type": "card",
+   "text": "1998:\n3 CHILDREN",
+   "sub": "LOTS OF GUM, SOMETIMES WITH COINS",
+   "sfx_at": [
+    [
+     "paper",
+     "ninety-eight,"
+    ]
+   ]
+  },
+  {
+   "at": "blockages.",
+   "type": "card",
+   "text": "BLOCKAGES"
+  },
+  {
+   "at": "rare,",
+   "type": "photo",
+   "photo": "photo-bubble.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "GUMBALLS"
+  },
+  {
+   "at": "One",
+   "type": "card",
+   "text": "ONE PIECE?\nNO PROBLEM",
+   "stamp": "MYTH",
+   "stamp_at": "problem."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
