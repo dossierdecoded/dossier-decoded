@@ -1,0 +1,46 @@
+{
+ "slug": "086-swallowed-gum",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] Swallowed gum does not stay in your stomach for seven years. It's usually gone in a few days. Myths you were taught in school, part eighteen. It's true that your body can't digest gum. The rubbery base is made to resist breaking down. The sugar and flavor get absorbed, but the gum itself doesn't. That's where the myth comes from. But your body doesn't need to digest something to get rid of it. Corn, seeds and popcorn kernels aren't fully digested either. Your gut just pushes them along, and they come out the other end. Gum is the same. Doctors who look inside people's stomachs and intestines say they almost never find old gum. If the myth were true, they'd find it in nearly everyone. There is one real risk. In nineteen ninety-eight, doctors described three children who had swallowed lots of gum, sometimes with coins or seeds, and ended up with blockages. That's rare, and it took a lot of gum. One piece is no problem. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file eighty-six. Because swallowed gum does not stay in your stomach for seven years.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "gum",
+   "query": "chewing gum pieces",
+   "n": 1
+  },
+  {
+   "slug": "bubble",
+   "query": "bubble gum bubble",
+   "n": 1
+  },
+  {
+   "slug": "chicle",
+   "query": "chicle tree Manilkara zapota",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}

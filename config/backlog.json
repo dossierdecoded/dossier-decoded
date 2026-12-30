@@ -677,6 +677,15 @@
    "hints": "NPS Cape Hatteras; USCG; NC DNCR"
   },
   {
+   "case": "086",
+   "slug": "swallowed-gum",
+   "topic": "Does swallowed gum stay in you for seven years?",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 55,
+   "hints": "Scientific American; Milov 1998 Pediatrics; Duke; KidsHealth"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
