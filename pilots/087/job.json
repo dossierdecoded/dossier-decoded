@@ -1,0 +1,51 @@
+{
+ "slug": "087-oak-island",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] For more than two hundred years, people have been digging on one small island in Canada for a treasure nobody has ever found. It's Oak Island, in Nova Scotia. The legend says that in seventeen ninety-five, a teenager named Daniel McGinnis found a strange dip in the ground under an old oak tree. He and his friends started digging. Every few feet, they hit a layer of logs. Later diggers went deeper, and the hole kept flooding with seawater, as if someone had built tunnels to protect it. They called it the Money Pit. Pirate gold. Templar treasure. Even lost Shakespeare manuscripts. People have spent millions chasing every theory. And people have died. In nineteen sixty-five, four men died in a single shaft, three of them going in to rescue the first. That made six deaths in total. A local legend says seven must die before the treasure is found. Skeptics point out that the earliest written version of the story appeared more than sixty years after it supposedly happened. And the pit might just be a natural sinkhole. The search is still going. Is anything down there? Tell me in the comments. This is Dossier Decoded, case file eighty-seven. Because people have been digging for two hundred years for a treasure nobody has ever found.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "island",
+   "query": "Oak Island Nova Scotia aerial",
+   "n": 1
+  },
+  {
+   "slug": "pit",
+   "query": "Oak Island money pit",
+   "n": 1
+  },
+  {
+   "slug": "map",
+   "query": "Oak Island map 1931",
+   "n": 1
+  },
+  {
+   "slug": "shaft",
+   "query": "Oak Island excavation",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}

@@ -686,6 +686,15 @@
    "hints": "Scientific American; Milov 1998 Pediatrics; Duke; KidsHealth"
   },
   {
+   "case": "087",
+   "slug": "oak-island",
+   "topic": "The Oak Island Money Pit",
+   "pillar": "Unsolved",
+   "format": "case-file",
+   "target_seconds": 60,
+   "hints": "Canadian Encyclopedia; Skeptoid 129; History UK"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",
