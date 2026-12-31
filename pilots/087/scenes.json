@@ -1,0 +1,133 @@
+{
+ "title": "OAK ISLAND",
+ "case": "087",
+ "scenes": [
+  {
+   "at": "For",
+   "type": "photo",
+   "photo": "photo-island.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "label": "OAK ISLAND, 1931",
+   "stamp": "NOTHING FOUND",
+   "stamp_at": "found."
+  },
+  {
+   "at": "It's",
+   "type": "card",
+   "text": "OAK ISLAND",
+   "red": true,
+   "sub": "NOVA SCOTIA, CANADA"
+  },
+  {
+   "at": "seventeen",
+   "type": "card",
+   "text": "1795",
+   "sub": "A TEENAGER FINDS A DIP IN THE GROUND"
+  },
+  {
+   "at": "logs.",
+   "type": "card",
+   "text": "EVERY FEW FEET:\nLOGS"
+  },
+  {
+   "at": "flooding",
+   "type": "card",
+   "text": "FLOODED WITH\nSEAWATER",
+   "red": true
+  },
+  {
+   "at": "Money",
+   "type": "photo",
+   "photo": "photo-pit.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "DIAGRAM OF THE MONEY PIT",
+   "fit": "contain"
+  },
+  {
+   "at": "Pirate",
+   "type": "card",
+   "text": "PIRATE GOLD?\nTEMPLARS?\nSHAKESPEARE?"
+  },
+  {
+   "at": "millions",
+   "type": "photo",
+   "photo": "photo-shaft.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "NEW YORK HERALD, 1866",
+   "fit": "contain",
+   "sfx_at": [
+    [
+     "paper",
+     "millions"
+    ]
+   ]
+  },
+  {
+   "at": "sixtyfive,",
+   "type": "card",
+   "text": "1965:\n4 DEAD\nIN ONE SHAFT",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "sixtyfive,"
+    ]
+   ]
+  },
+  {
+   "at": "six",
+   "type": "card",
+   "text": "6 DEATHS\nIN TOTAL"
+  },
+  {
+   "at": "seven",
+   "type": "card",
+   "text": "\"7 MUST DIE\"",
+   "sub": "LOCAL LEGEND"
+  },
+  {
+   "at": "Skeptics",
+   "type": "card",
+   "text": "STORY FIRST\nWRITTEN 60+\nYEARS LATER"
+  },
+  {
+   "at": "sinkhole.",
+   "type": "card",
+   "text": "JUST A\nSINKHOLE?",
+   "stamp": "UNSOLVED",
+   "stamp_at": "going."
+  },
+  {
+   "at": "Is",
+   "type": "card",
+   "text": "IS ANYTHING\nDOWN THERE?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
