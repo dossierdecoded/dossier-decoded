@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:13:01+00:00",
+ "updated": "2026-12-31T21:30:18+00:00",
  "youtube_channel": {
   "subscribers": 513,
   "views": 19835
@@ -2791,8 +2791,8 @@
     "comments": 0,
     "privacy": "public",
     "published": "2026-12-28T16:59:40Z",
-    "avg_view_pct": 56.43,
-    "avg_view_sec": 36,
+    "avg_view_pct": 54.98,
+    "avg_view_sec": 35,
     "shares": 0,
     "subs_gained": 1
    },
@@ -2817,11 +2817,15 @@
    "yt": {
     "id": "S6xh1GtLXlY",
     "url": "https://youtube.com/shorts/S6xh1GtLXlY",
-    "views": 83,
+    "views": 99,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
-    "published": "2026-12-29T17:47:18Z"
+    "published": "2026-12-29T17:47:18Z",
+    "avg_view_pct": 63.71,
+    "avg_view_sec": 44,
+    "shares": 0,
+    "subs_gained": 0
    },
    "ig": {
     "id": "18136138531851597",
@@ -2844,7 +2848,7 @@
    "yt": {
     "id": "iaSiNhkPAnE",
     "url": "https://youtube.com/shorts/iaSiNhkPAnE",
-    "views": 17,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
