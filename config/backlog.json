@@ -695,6 +695,15 @@
    "hints": "Canadian Encyclopedia; Skeptoid 129; History UK"
   },
   {
+   "case": "088",
+   "slug": "blue-blood",
+   "topic": "Is the blood in your veins blue?",
+   "pillar": "Myth vs fact",
+   "format": "case-file",
+   "target_seconds": 55,
+   "hints": "Kienle 1996 Applied Optics; Live Science; Baird WTAMU"
+  },
+  {
    "case": "076",
    "slug": "popeye",
    "topic": "Operation Popeye: cloud seeding as a weapon over the Ho Chi Minh Trail",

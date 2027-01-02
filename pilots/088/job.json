@@ -1,0 +1,51 @@
+{
+ "slug": "088-blue-blood",
+ "pillar": "Myth vs fact",
+ "format": "case-file",
+ "script": "[serious] The blood in your veins is not blue. Human blood is always red. Myths you were taught in school, part nineteen. Many of us learned that blood turns blue when it loses its oxygen, and only turns red again when it touches air. But if that were true, every blood test would fill a tube with blue blood. It never does. Blood that's just been drawn straight from a vein, without touching air, comes out dark red. Blood is red because of hemoglobin, the iron-rich protein that carries oxygen. With oxygen, it's bright red. Without it, it's a darker red. Never blue. So why do veins look blue? It's a trick of light. Red light travels deeper into skin, and the blood in a deep vein soaks up more of it. Less red light bounces back from that spot than from the skin around it, so the vein looks bluish by comparison. In nineteen ninety-six, scientists measured exactly this. School diagrams don't help either. They draw veins blue and arteries red, just to tell them apart. Some animals really do have blue blood, like octopuses and horseshoe crabs. Just not us. Which myth should I bust next? Tell me in the comments. This is Dossier Decoded, case file eighty-eight. Because the blood in your veins is not blue.",
+ "pdf": null,
+ "commons": [
+  {
+   "slug": "veins",
+   "query": "veins on hand",
+   "n": 1
+  },
+  {
+   "slug": "tube",
+   "query": "blood collection tube venous",
+   "n": 1
+  },
+  {
+   "slug": "crab",
+   "query": "horseshoe crab blood harvesting",
+   "n": 1
+  },
+  {
+   "slug": "octopus",
+   "query": "octopus vulgaris",
+   "n": 1
+  }
+ ],
+ "sfx": [
+  {
+   "slug": "drone",
+   "text": "dark low ambient drone, tense documentary underscore, slow pulsing sub bass, no melody, seamless",
+   "seconds": 22
+  },
+  {
+   "slug": "stamp",
+   "text": "a heavy rubber stamp slamming down on paper on a wooden desk, single hit, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "paper",
+   "text": "a single sheet of paper being slid across a desk and flipped, close up",
+   "seconds": 1.2
+  },
+  {
+   "slug": "hit",
+   "text": "deep cinematic impact hit, single boom, short tail",
+   "seconds": 1.5
+  }
+ ]
+}
