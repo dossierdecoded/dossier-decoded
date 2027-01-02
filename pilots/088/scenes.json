@@ -1,0 +1,125 @@
+{
+ "title": "BLUE BLOOD",
+ "case": "088",
+ "scenes": [
+  {
+   "at": "The",
+   "type": "photo",
+   "photo": "photo-veins.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "label": "THE TEXTBOOK VERSION",
+   "stamp": "NOT BLUE",
+   "stamp_at": "red."
+  },
+  {
+   "at": "Myths",
+   "type": "card",
+   "text": "MYTHS YOU\nWERE TAUGHT\nIN SCHOOL",
+   "sub": "PART 19"
+  },
+  {
+   "at": "learned",
+   "type": "card",
+   "text": "\"BLUE UNTIL\nIT TOUCHES AIR\""
+  },
+  {
+   "at": "test",
+   "type": "card",
+   "text": "EVERY BLOOD\nTEST WOULD\nBE BLUE",
+   "red": true
+  },
+  {
+   "at": "drawn",
+   "type": "card",
+   "text": "STRAIGHT FROM\nA VEIN:\nDARK RED"
+  },
+  {
+   "at": "hemoglobin,",
+   "type": "card",
+   "text": "HEMOGLOBIN",
+   "sub": "THE IRON-RICH PROTEIN",
+   "sfx_at": [
+    [
+     "paper",
+     "hemoglobin,"
+    ]
+   ]
+  },
+  {
+   "at": "bright",
+   "type": "card",
+   "text": "WITH OXYGEN:\nBRIGHT RED"
+  },
+  {
+   "at": "darker",
+   "type": "card",
+   "text": "WITHOUT:\nDARK RED"
+  },
+  {
+   "at": "Never",
+   "type": "card",
+   "text": "NEVER\nBLUE",
+   "red": true,
+   "sfx_at": [
+    [
+     "hit",
+     "Never"
+    ]
+   ]
+  },
+  {
+   "at": "trick",
+   "type": "card",
+   "text": "A TRICK\nOF LIGHT"
+  },
+  {
+   "at": "bounces",
+   "type": "card",
+   "text": "LESS RED LIGHT\nBOUNCES BACK"
+  },
+  {
+   "at": "nineteen",
+   "type": "card",
+   "text": "1996:\nMEASURED"
+  },
+  {
+   "at": "diagrams",
+   "type": "card",
+   "text": "DIAGRAMS USE\nBLUE JUST TO\nTELL THEM APART"
+  },
+  {
+   "at": "octopuses",
+   "type": "photo",
+   "photo": "photo-crab.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "label": "HORSESHOE CRAB: TRULY BLUE BLOOD",
+   "stamp": "MYTH",
+   "stamp_at": "us."
+  },
+  {
+   "at": "Which",
+   "type": "card",
+   "text": "WHICH MYTH\nSHOULD I\nBUST NEXT?",
+   "red": true,
+   "sub": "TELL ME IN THE COMMENTS"
+  },
+  {
+   "at": "This",
+   "type": "end"
+  }
+ ]
+}
