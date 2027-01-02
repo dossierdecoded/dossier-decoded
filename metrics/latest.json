@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T03:37:39+00:00",
+ "updated": "2027-01-02T05:53:52+00:00",
  "youtube_channel": {
   "subscribers": 513,
-  "views": 19901
+  "views": 19953
  },
  "instagram_account": {
   "followers_count": 14,
-  "media_count": 87,
+  "media_count": 88,
   "username": "dossierdecoded"
  },
  "videos": [
@@ -2848,7 +2848,7 @@
    "yt": {
     "id": "iaSiNhkPAnE",
     "url": "https://youtube.com/shorts/iaSiNhkPAnE",
-    "views": 107,
+    "views": 108,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -2872,6 +2872,33 @@
    },
    "title": "Does Swallowed Gum Really Stay in You for 7 Years?",
    "duration": 60.7
+  },
+  {
+   "case": "087",
+   "pillar": "Myth vs fact",
+   "yt": {
+    "id": "-0eew6joas4",
+    "url": "https://youtube.com/shorts/-0eew6joas4",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "published": "2027-01-02T05:50:10Z"
+   },
+   "ig": {
+    "id": "18122752310040980",
+    "url": "https://www.instagram.com/reel/DhrqnoVz_F7/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "avg_watch_sec": 0.0
+   },
+   "title": "Is There Really Treasure Buried on Oak Island?",
+   "duration": 68.0
   },
   {
    "case": "L01",
